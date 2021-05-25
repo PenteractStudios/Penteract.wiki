@@ -1,1 +1,1 @@
-Welcome to the Penteract wiki!
+Welcome to the GameDesign wiki!

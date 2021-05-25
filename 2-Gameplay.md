@@ -1,0 +1,64 @@
+# Core Game pillars
+- Character switching
+- Enemy hordes
+- Improve skills
+
+# Game Mechanics
+## Character skills
+
+**FANG** 
+1. **Movement**. Fast speed
+2. **Shoot**. Dual handguns: High damage / Low Firerate / Hold to fire
+3. **Dash**. Moves forward fast: Long Distance / Low Cooldown / Dashing through enemies damages them
+4. **Crowd Control**. PEM in an area: Stun / Damage increase to enemies / Long Cooldown
+5. **Special**. TBD
+
+**0-NIMARU**
+1. **Movement**. Slow speed
+2. **Shoot**. Machinegun: Low Damage / High Firerate / Hold to fire
+3. **Shield**. Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown
+4. **Crowd Control**. Push enemies backwards: Long / Low damage / Enemy movement reduction / Long cooldown
+5. **Special**. TBD
+
+## Enemy skills
+
+**MELEE GRUNT**
+1. **Movement** Slightly slower than Fang
+2. **Attack** Melee: 10% health damage
+
+**RANGED GRUNT**
+1. **Movement**
+2. **Attack** Ranged:
+
+**SPECIAL**
+1. **Movement**
+2. **Attack** Ranged:
+
+**COLOSSUS**
+1. **Movement**
+2. **Attack**:
+
+# Items & Powerups
+--
+# Progression & Challenge
+
+## Gameplay flow
+### Level 1
+
+* [Editable chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
+* [Image](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
+
+### UI
+
+Game screens diagram
+
+https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=sharing
+
+## HUD
+
+![](https://cdn.discordapp.com/attachments/834110438043418674/839513274428424232/HUD_mockup-2.png)
+
+Mockup
+
+# Losing
+--
