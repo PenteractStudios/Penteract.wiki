@@ -110,6 +110,10 @@ The tutorials appear at the upper center of the screen.
 After a tutorial appears in the screen, the game time should be stopped, so the player or enemies cannot move or shoot, and the animations are paused, etc. (The time stops after the sliding animation of the tutorial window.)  
 The game time reactivates at the moment the player inputs the key to close the tutorial (spacebar). (The time reactivates before closing the window, to be able to perform the close button and sliding animations.)  
 
+### 3. Dialogues
+The dialgues windows will mostly appear during cutscenes.  
+Even so, some short dialogues will appear during
+
 ***
 
 # Losing
