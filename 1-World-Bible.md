@@ -142,11 +142,11 @@ _**Duke turns around and the barrier activates.**_
 
 _**Security is activated (animation, or another kind of scenical feedback)**_
 
-`>> SKIP GOES HERE`
-
 **Rosamonde**:  
 > Fang, I thought you never failed a contract. 
 > Get this done!
+
+`>> SKIP GOES HERE`
 
 `Tutorial 1 shows up.`
 
