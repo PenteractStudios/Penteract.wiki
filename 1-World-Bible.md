@@ -179,7 +179,7 @@ _**Tutorial Upgrades shows up.**_
 
 **Fang**:  
 > It seems some strange kind of energy container…
-> If we find more, I could try to plug it on us and see what it does!
+> This might become useful if we find some more.
 
 ### Find Powerup 2
 
