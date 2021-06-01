@@ -172,7 +172,7 @@ _The exit door is opened after closing the tutorial._
 **Onimaru**:  
 > Ready for action.
 
-### Find Powerup 1
+### 3. Find Powerup 1
 `Tutorial Upgrades 1/3 shows up.`
 
 **Onimaru**:  
@@ -182,9 +182,9 @@ _The exit door is opened after closing the tutorial._
 > It seems some strange kind of energy container…  
 > This might become useful if we find some more.
 
-### Find Powerup 2
+### 4. Find Powerup 2
 
-### Find Powerup 3
+### 5. Find Powerup 3
 
-### z. TUTORIALS
+### 9. TUTORIALS
 ![](https://media.discordapp.net/attachments/834110438043418674/849298758344900648/Sin_titulo.png?width=1034&height=677)
