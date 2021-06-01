@@ -74,20 +74,23 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 ![](https://media.discordapp.net/attachments/834110438043418674/849282995970244678/gifswitch.gif)
 
 ### Life + Cooldowns
-* Loosing life
+* Loosing life + Hurt overlay
 * Recovering Life
 * Skill Cooldown
-* Skill Duration
+* Skill Duration  
 
-![](https://media.discordapp.net/attachments/834110438043418674/849285995534352414/lifecoodowns.gif)
+![](https://cdn.discordapp.com/attachments/834110438043418674/849288669171810375/lifecooldowns.gif)
+
+### Dialogues + Tutorials
+![](https://cdn.discordapp.com/attachments/834110438043418674/849290483326648380/dialoguetutorial.gif)
 
 
 ***
 
 # DIALOGUES
 _Each dialogue popup is represented by the name of the talking character and its lines._  
-_If the same character says multiple lines, these might be divided in separated dialogue popups._  
-_The following example would open 2 popups, one after the other._  
+_If the same character says multiple lines, these might be divided in separated textboxes._  
+_The following example would open in 2 textboxes, one after the other._  
 **Fang**:  
 > Hello!
 
