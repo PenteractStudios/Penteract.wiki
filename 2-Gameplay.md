@@ -87,15 +87,18 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 ***
 
 # Dialogues
-(Find the dialogues text in World Bible)  
-_Each dialogue popup is represented by the name of the talking character and its lines._  
-_If the same character says multiple lines, these might be divided in separated textboxes._  
-_The following example would open in 2 textboxes, one after the other._  
+_(Find the dialogues text in World Bible)_  
+Each dialogue popup is represented by the name of the talking character and its lines.  
+If the same character says multiple lines, these might be divided in separated textboxes.  
+The following example would open in 2 textboxes, one after the other.
+
 **Fang**:  
 > Hello!
 
 **Fang**:  
 > How are you?
+
+explain game time
 
 ***
 
