@@ -98,7 +98,11 @@ The following example would open in 2 textboxes, one after the other.
 **Fang**:  
 > How are you?
 
-explain game time
+
+### 1. Intro Cutscene
+The intro cutscene will be played from a video stream, so the dialogues don't have to be scipted in the engine.  
+This video will be generated using Maya rendering.  
+During the cutscene, there must appear an in-game button to skip it, 
 
 ***
 
