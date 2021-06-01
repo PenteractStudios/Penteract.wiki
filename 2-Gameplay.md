@@ -58,10 +58,11 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 
 ![](https://cdn.discordapp.com/attachments/834110438043418674/839513274428424232/HUD_mockup-2.png)
 
-INTRO CUTSCENE
-Botó SKIP
+## DIALOGUES
+### INTRO CUTSCENE
+SKIP BUTTON >>
 
-Rosamonde: Fang, you are close to your target.
+<span style="color:green">*Rosamonde*</span>: Fang, you are close to your target.
 Rosamonde: Remember: Ambush Duke outside Milibot offices on his way to the factory.
 Rosamonde: You will only get one chance like this.
                         Do not fail, or you will have to face all his security systems.
