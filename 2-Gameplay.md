@@ -5,8 +5,10 @@
 
 # Game Mechanics
 ## Character skills
-** Character Switch**  
 
+**Character Switch **
+
+![caption](https://media.discordapp.net/attachments/834110438043418674/849282995970244678/gifswitch.gif)
 
 **FANG** 
 1. **Movement**. Fast speed
