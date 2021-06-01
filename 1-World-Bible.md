@@ -113,13 +113,13 @@ The CEO of Synthetica -- a “Body and mind” corporation that produces life an
 **Fang**:  
 > Anyway. Let’s do this.
 
-_**Fang advances to the Plaza and finds Duke making his way out.**_
+_**Fang advances to the Plaza and finds Duke making his way out.**_  
 _**Fang shoots Duke. Bullet-cancel effects. Duke staggers behind the exit barrier (now open).**_
 
 **Fang**:  
 > Damn. Was that the Thermal Plating?
 
-_**Duke turns around and the barrier activates, closing the Plaza exit.**_  
+_**Duke turns around and the barrier activates, closing the Plaza exit.**_
 
 **Duke**:  
 > Oh Fang!  
