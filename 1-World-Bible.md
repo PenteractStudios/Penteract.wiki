@@ -154,18 +154,25 @@ _**End of cutscene. Game is activated.**_
 _**Enemies start spawning and Duke exits the scene walking.**_
 
 ### 2. CHARACTER SWITCH TUTORIAL
+Appears right after clearing the first encounter.
+
 **Fang**:  
 > That was more than I was expecting.
 > Oni! Take the lead here!
 
-_**Tutorial 2 shows up.**_
-_**Onimaru skills and switch button will appear here in the HUD.**_
-_**Switch button should be highlighted until it is pressed.**_
+_**Tutorial 2 shows up.**_  
+_**Onimaru skills and switch button will appear at this same moment in the HUD.**_  
 
-Onimaru: XXXX
+_**Switch button should be highlighted until it is pressed.**_  
+_**The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly.**_  
+
+_**The exit door is opened after closing the tutorial.**_
+
+**Onimaru**:  
+> Ready for action.
 
 ### Find Powerup 1
-_**Tutorial Upgrades shows up.**_
+_**Tutorial Upgrades shows up.**_  
 **Onimaru**:  
 > Hey Fang, look at this.
 
