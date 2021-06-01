@@ -194,9 +194,21 @@ _**Security is activated (animation, or another kind of scenical feedback)**_
 _**End of cutscene. Game is activated.**_  
 _**Enemies start spawning and Duke exits the scene walking.**_
 
+### 2. CHARACTER SWITCH TUTORIAL
+**Fang**:  
+> That was more than I was expecting.
+> Oni! Take the lead here!
+
+_**Tutorial 2 shows up.**_
+_**Onimaru skills and switch button will appear here in the HUD.**_
+_**Switch button should be highlighted until it is pressed.**_
+
+Onimaru: Much better. Hiding in that Capsule is not comfortable. (o algo q faci referencia?)
+                   I got your back, Fang.
+
 
 ### z. TUTORIALS
-
+![](https://media.discordapp.net/attachments/834110438043418674/849298758344900648/Sin_titulo.png?width=1034&height=677)
 
 # Losing
 --
