@@ -57,16 +57,6 @@ The CEO of Synthetica -- a “Body and mind” corporation that produces life an
 ***
 
 # DIALOGUES
-_Each dialogue popup is represented by the name of the talking character and its lines._  
-_If the same character says multiple lines, these might be divided in separated textboxes._  
-_The following example would open in 2 textboxes, one after the other._  
-**Fang**:  
-> Hello!
-
-**Fang**:  
-> How are you?
-
-
 ### 1. INTRO CUTSCENE
 `SKIP BUTTON >>`
 
