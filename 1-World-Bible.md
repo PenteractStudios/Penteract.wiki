@@ -173,12 +173,13 @@ _**The exit door is opened after closing the tutorial.**_
 > Ready for action.
 
 ### Find Powerup 1
-_**Tutorial Upgrades shows up.**_  
+_**Tutorial Upgrades shows up.**_
+
 **Onimaru**:  
 > Hey Fang, look at this.
 
 **Fang**:  
-> It seems some strange kind of energy container…
+> It seems some strange kind of energy container…  
 > This might become useful if we find some more.
 
 ### Find Powerup 2
