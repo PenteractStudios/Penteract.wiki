@@ -172,9 +172,20 @@ _**Tutorial 2 shows up.**_
 _**Onimaru skills and switch button will appear here in the HUD.**_
 _**Switch button should be highlighted until it is pressed.**_
 
-Onimaru: Much better. Hiding in that Capsule is not comfortable. (o algo q faci referencia?)
-                   I got your back, Fang.
+Onimaru: XXXX
 
+### Find Powerup 1
+_**Tutorial Upgrades shows up.**_
+**Onimaru**:  
+> Hey Fang, look at this.
+
+**Fang**:  
+> It seems some strange kind of energy container…
+> If we find more, I could try to plug it on us and see what it does!
+
+### Find Powerup 2
+
+### Find Powerup 3
 
 ### z. TUTORIALS
 ![](https://media.discordapp.net/attachments/834110438043418674/849298758344900648/Sin_titulo.png?width=1034&height=677)
