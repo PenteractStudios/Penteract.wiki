@@ -109,17 +109,17 @@ The CEO of Synthetica -- a “Body and mind” corporation that produces life an
 > Do not long for your revenge, Fang, concentrate in the task.  
 
 **Fang**:  
-> Sigh… You and your military mind should try to enjoy the thrill sometime.  
+> _Sigh…_ You and your military mind should try to enjoy the thrill sometime.  
 **Fang**:  
 > Anyway. Let’s do this.
 
-_**Fang advances to the Plaza and finds Duke making his way out.**_  
-_**Fang shoots Duke. Bullet-cancel effects. Duke staggers behind the exit barrier (now open).**_
+_Fang advances to the Plaza and finds Duke making his way out._  
+_Fang shoots Duke. Bullet-cancel effects. Duke staggers behind the exit barrier (now open)._
 
 **Fang**:  
 > Damn. Was that the Thermal Plating?
 
-_**Duke turns around and the barrier activates, closing the Plaza exit.**_
+_Duke turns around and the barrier activates, closing the Plaza exit._
 
 **Duke**:  
 > Oh Fang!  
@@ -141,7 +141,7 @@ _**Duke turns around and the barrier activates, closing the Plaza exit.**_
 > Let’s see how an outdated pile of junk like you performs against my last creations…
 > Security!!
 
-_**Security is activated (animation, or another kind of scenical feedback)**_
+_Security is activated (animation, or another kind of scenical feedback)_
 
 **Rosamonde**:  
 > Fang, I thought you never failed a contract. 
@@ -151,29 +151,29 @@ _**Security is activated (animation, or another kind of scenical feedback)**_
 
 `Tutorial 1 shows up.`
 
-_**End of cutscene. Game is activated.**_  
-_**Enemies start spawning and Duke exits the scene walking.**_
+_End of cutscene. Game is activated._  
+_Enemies start spawning and Duke exits the scene walking._
 
 ### 2. CHARACTER SWITCH TUTORIAL
-Appears right after clearing the first encounter.
+This dialogue appears right after clearing the first encounter.
 
 **Fang**:  
 > That was more than I was expecting.
 > Oni! Take the lead here!
 
-_**Tutorial 2 shows up.**_  
-_**Onimaru skills and switch button will appear at this same moment in the HUD.**_  
+`Tutorial 2 shows up.`  
+_Onimaru skills and switch button will appear at this same moment in the HUD._  
 
-_**Switch button should be highlighted until it is pressed.**_  
-_**The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly.**_  
+_Switch button should be highlighted until it is pressed._  
+_The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly._  
 
-_**The exit door is opened after closing the tutorial.**_
+_The exit door is opened after closing the tutorial._
 
 **Onimaru**:  
 > Ready for action.
 
 ### Find Powerup 1
-_**Tutorial Upgrades shows up.**_
+`Tutorial Upgrades 1/3 shows up.`
 
 **Onimaru**:  
 > Hey Fang, look at this.
