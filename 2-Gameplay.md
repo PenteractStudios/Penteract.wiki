@@ -87,10 +87,10 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 ***
 
 # Dialogues
-_(Find the dialogues text in World Bible)_  
-Each dialogue popup is represented by the name of the talking character and its lines.  
+_(Find the dialogues text in "World Bible" page)_  
+Each dialogue popup is represented by the name of the talking character and its lines inside a textbox.  
 If the same character says multiple lines, these might be divided in separated textboxes.  
-The following example would open in 2 textboxes, one after the other.
+The following example would open in 2 textboxes, one after the other in the same dialogue popup.
 
 **Fang**:  
 > Hello!
@@ -102,7 +102,13 @@ The following example would open in 2 textboxes, one after the other.
 ### 1. Intro Cutscene
 The intro cutscene will be played from a video stream, so the dialogues don't have to be scipted in the engine.  
 This video will be generated using Maya rendering.  
-During the cutscene, there must appear an in-game button to skip it, 
+During the cutscene, there must appear an in-game SKIP button to the moment indicated in "World Bible" page.  
+At this moment the game starts and the 1st tutorial (Fang Skillset) appears.  
+
+### 2. Tutorials
+The tutorials appear at the upper center of the screen.  
+After a tutorial appears in the screen, the game time should be stopped, so the player or enemies cannot move or shoot, and the animations are paused, etc. (The time stops after the sliding animation of the tutorial window.)  
+The game time reactivates at the moment the player inputs the key to close the tutorial (spacebar). (The time reactivates before closing the window, to be able to perform the close button and sliding animations.)  
 
 ***
 
