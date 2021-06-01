@@ -194,5 +194,9 @@ _**Security is activated (animation, or another kind of scenical feedback)**_
 _**End of cutscene. Game is activated.**_  
 _**Enemies start spawning and Duke exits the scene walking.**_
 
+
+### z. TUTORIALS
+
+
 # Losing
 --
