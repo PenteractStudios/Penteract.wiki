@@ -100,9 +100,9 @@ The following example would open in 2 textboxes, one after the other in the same
 
 
 ### 1. Intro Cutscene
-The intro cutscene will be played from a video stream, so the dialogues don't have to be scipted in the engine.  
+The intro cutscene will be played from a video stream, so the dialogues here will not have to be scipted in the engine.  
 This video will be generated using Maya rendering.  
-During the cutscene, there must appear an in-game SKIP button to the moment indicated in "World Bible" page.  
+During the cutscene, there must appear an in-game SKIP button, that leads to the moment indicated in "World Bible" page.  
 At this moment the game starts and the 1st tutorial (Fang Skillset) appears.  
 
 ### 2. Tutorials
@@ -111,7 +111,7 @@ After a tutorial appears in the screen, the game time should be stopped, so the 
 The game time reactivates at the moment the player inputs the key to close the tutorial (spacebar). (The time reactivates before closing the window, to be able to perform the close button and sliding animations.)  
 
 ### 3. Dialogues
-The dialgues windows will mostly appear during cutscenes.  
+The dialogue windows will mostly appear during cutscenes.  
 Even so, some short dialogues will appear during some parts of the game (when finding an Upgrade or after some combats).  
 These dialogue windows will not block the game time, as they appear in "resting phases" of the gameplay.  
 The player should be able to advance though them and close them using the spacebar, while playing normally.
