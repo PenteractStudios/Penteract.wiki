@@ -6,9 +6,7 @@
 # Game Mechanics
 ## Character skills
 
-**Character Switch **
-
-![caption](https://media.discordapp.net/attachments/834110438043418674/849282995970244678/gifswitch.gif)
+1. **Character Switch**
 
 **FANG** 
 1. **Movement**. Fast speed
@@ -66,9 +64,23 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 
 ## HUD
 
-![](https://cdn.discordapp.com/attachments/834110438043418674/839513274428424232/HUD_mockup-2.png)
+### General View
+![](https://media.discordapp.net/attachments/834110438043418674/849284142566604840/Mockup.png?width=1203&height=677)
+![](https://media.discordapp.net/attachments/834110438043418674/849284569718325308/Layout_Skills_panel.png)
 
-Mockup
+
+### Character Switch
+
+![](https://media.discordapp.net/attachments/834110438043418674/849282995970244678/gifswitch.gif)
+
+### Life + Cooldowns
+* Loosing life
+* Recovering Life
+* Skill Cooldown
+* Skill Duration
+
+![](https://media.discordapp.net/attachments/834110438043418674/849285995534352414/lifecoodowns.gif)
+
 
 ***
 
