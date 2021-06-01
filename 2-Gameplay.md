@@ -84,5 +84,12 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 ### Dialogues + Tutorials
 ![](https://cdn.discordapp.com/attachments/834110438043418674/849290483326648380/dialoguetutorial.gif)
 
+***
+
+# Dialogues
+
+
+***
+
 # Losing
 --
