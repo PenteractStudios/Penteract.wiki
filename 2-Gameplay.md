@@ -112,7 +112,9 @@ The game time reactivates at the moment the player inputs the key to close the t
 
 ### 3. Dialogues
 The dialgues windows will mostly appear during cutscenes.  
-Even so, some short dialogues will appear during
+Even so, some short dialogues will appear during some parts of the game (when finding an Upgrade or after some combats).  
+These dialogue windows will not block the game time, as they appear in "resting phases" of the gameplay.  
+The player should be able to advance though them and close them using the spacebar, while playing normally.
 
 ***
 
