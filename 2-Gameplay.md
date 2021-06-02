@@ -6,31 +6,28 @@
 # GAME MECHANICS
 ## PLAYER CHARACTER SKILLS
 
-1. **Character Switch**
+> 1. **Character Switch**: Change from Fang to Onimaru and viceversa.
 
-**FANG** 
-1. **Movement**. Fast speed
-2. **Shoot**. Dual handguns: High damage / Low Firerate / Hold to fire
-3. **Dash**. Moves forward fast: Long Distance / Low Cooldown / Dashing through enemies damages them
-4. **Crowd Control**. PEM in an area: Stun / Damage increase to enemies / Long Cooldown
-5. **Special**. TBD
+* **FANG** 
+> 1. **Movement**: Fast speed.
+> 2. **Shoot**: Dual handguns. High damage / Low Firerate / Hold to fire.
+> 3. **Dash**: Moves forward fast. Long Distance / Low Cooldown / Dashing through enemies damages them.
+> 4. **Crowd Control**: PEM in an area. Stun / Damage increase to enemies / Long Cooldown.
+> 5. **Special**: TBD.
 
-**0-NIMARU**
-1. **Movement**. Slow speed
-2. **Shoot**. Machinegun: Low Damage / High Firerate / Hold to fire
-3. **Shield**. Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown
-4. **Crowd Control**. Push enemies backwards: Long / Low damage / Enemy movement reduction / Long cooldown
-5. **Special**. TBD
+* **0-NIMARU**
+> 1. **Movement**: Slow speed.
+> 2. **Shoot**: Machinegun. Low Damage / High Firerate / Hold to fire.
+> 3. **Shield**: Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown.
+> 4. **Crowd Control**: Push enemies backwards. Long / Low damage / Enemy movement reduction / Long cooldown.
+> 5. **Special**: TBD.
 
 ## ENEMY SKILLS
 
-**MELEE GRUNT**
-1. **Movement** Slightly slower than Fang
-2. **Attack** Melee: 10% health damage
-
-**RANGED GRUNT**
-1. **Movement**
-2. **Attack** Ranged:
+* **GRUNT**
+1. **Movement**: Slightly slower than Fang.
+2. **Melee Attack**: 10% health damage (Only melee Grunts).
+2. **Ranged Attack**: (Only ranged Grunts).
 
 **SPECIAL**
 1. **Movement**
