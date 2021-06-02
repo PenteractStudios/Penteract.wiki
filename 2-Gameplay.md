@@ -66,9 +66,9 @@ This upgrade is recieved at the moment the last Cell is found.
 
 # UI
 
-Game screens diagram
+## GAME MENUS
 
-https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=sharing
+![](https://media.discordapp.net/attachments/834110438043418674/849442634846175243/Game_screens_diagram.png?width=1046&height=677)
 
 ## HUD
 
