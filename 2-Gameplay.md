@@ -3,6 +3,8 @@
 - Enemy hordes
 - Improve skills
 
+***
+
 # GAME MECHANICS
 ## PLAYER CHARACTER SKILLS
 
