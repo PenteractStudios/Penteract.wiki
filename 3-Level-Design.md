@@ -111,7 +111,11 @@ COMBAT:
     * Phase 2: Same as before, each laser lasting 4s, but one laser activation every 2 seconds. That way from the second activation onwards, there's always 2 lasers activated.
     * Phase 3: Five pairs - AB, AC, CD, BD, BC. One random pair is activated during 2 seconds, then 1 second pause, and then another random pair is activated for 2 seconds. The same pair can be repeated consecutively. Unlike previous phases these activations are done without previous hint.
 
-### 1.4 - CUTSCENE - Opening the factor
+After defeating all the enemies, the factory door will open and a cutscene will trigger.
+
+FOR VS3: TOUCHING THE DOOR TRIGGERS WIN STATE
+
+### 1.4 - CUTSCENE - Opening the factory
 Once the encounter is finished and Fang/0-NMR approaches the factory door, cutscene is triggered. Rosamonde will explain that, connecting 0-NMR to the panel besides the door, Syntetika hackers can hack the door by restoring Fang's old register in Milibot database temporarily.
  
 ## Level 2: Factory
