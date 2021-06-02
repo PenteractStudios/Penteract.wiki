@@ -96,9 +96,9 @@ This upgrade is recieved at the moment the last Cell is found.
 
 ## DIALOGUES
 _(Find the dialogues text in "World Bible" page)_  
-Each dialogue popup is represented by the name of the talking character and its lines inside a textbox.  
+Each dialogue popup is represented by the name and portrait of the talking character and its lines inside a textbox.  
 If the same character says multiple lines, these might be divided in separated textboxes.  
-The following example would open in 2 textboxes, one after the other in the same dialogue popup.
+The following example would be printed in 2 textboxes, one after the other, in the same dialogue popup.
 
 **Fang**:  
 > Hello!
