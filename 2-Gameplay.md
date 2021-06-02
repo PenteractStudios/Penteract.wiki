@@ -1,10 +1,10 @@
-# Core Game pillars
+# CORE GAME PILLARS
 - Character switching
 - Enemy hordes
 - Improve skills
 
-# Game Mechanics
-## Character skills
+# GAME MECHANICS
+## PLAYER CHARACTER SKILLS
 
 1. **Character Switch**
 
@@ -22,7 +22,7 @@
 4. **Crowd Control**. Push enemies backwards: Long / Low damage / Enemy movement reduction / Long cooldown
 5. **Special**. TBD
 
-## Enemy skills
+## ENEMY SKILLS
 
 **MELEE GRUNT**
 1. **Movement** Slightly slower than Fang
@@ -40,15 +40,15 @@
 1. **Movement**
 2. **Attack**:
 
-## Items & Powerups
+## ITEMS & POWERUPS
 --
 
 
 ***
 
-# Progression & Challenge
+# PROGRESSION & CHALLENGE
 
-## Gameplay flow
+## GAMEPLAY FLOW
 ### Level 1
 
 * [Editable chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
@@ -86,7 +86,7 @@ https://drive.google.com/file/d/1euYWolGv2aqgS9Fv9r1PKmtTvn3zUwju/view?usp=shari
 
 ***
 
-# Dialogues
+## DIALOGUES
 _(Find the dialogues text in "World Bible" page)_  
 Each dialogue popup is represented by the name of the talking character and its lines inside a textbox.  
 If the same character says multiple lines, these might be divided in separated textboxes.  
@@ -116,9 +116,10 @@ Even so, some short dialogues will appear during some parts of the game (when fi
 These dialogue windows will not block the game time, as they appear in "resting phases" of the gameplay.  
 The player should be able to advance though them and close them using the spacebar, while playing normally.
 
-### 4. UPGRADES
+### 4. Upgrades
+The Upgrades windows appear in the same place as the Tutorials, but behave like Dialogues (they do not stop time).
 
 ***
 
-# Losing
+# LOSING
 --
