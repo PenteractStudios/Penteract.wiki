@@ -120,7 +120,7 @@ Once the encounter is finished and Fang/0-NMR approaches the factory door, cutsc
  
 ## Level 2: Factory
 
-![](https://cdn.discordapp.com/attachments/834110438043418674/849687542982115368/Lvl2Mockupwl.png)
+![](https://cdn.discordapp.com/attachments/834110438043418674/849687903235473478/Lvl2Mockupwl.png)
 
 ### 1. Elevator
 
