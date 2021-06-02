@@ -92,6 +92,9 @@ This upgrade is recieved at the moment the last Cell is found.
 ### Dialogues + Tutorials
 ![](https://cdn.discordapp.com/attachments/834110438043418674/849290483326648380/dialoguetutorial.gif)
 
+### 9. Tutorials and Powerups
+![](https://media.discordapp.net/attachments/772174897362894889/849530880166723614/Layout_text_Tuto__Powerup.png?width=1218&height=676)
+
 ## DIALOGUES
 _(Find the dialogues text in "World Bible" page)_  
 Each dialogue popup is represented by the name and portrait of the talking character and its lines inside a textbox.  
