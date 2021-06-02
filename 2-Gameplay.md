@@ -25,21 +25,30 @@
 ## ENEMY SKILLS
 
 * **GRUNT**
-1. **Movement**: Slightly slower than Fang.
-2. **Melee Attack**: 10% health damage (Only melee Grunts).
-2. **Ranged Attack**: (Only ranged Grunts).
+> 1. **Movement**: Slightly slower than Fang.
+> 2.1. **Melee Attack**: 10% health damage (Only melee Grunts).
+> 2.2. **Ranged Attack**: (Only ranged Grunts).
 
 **SPECIAL**
-1. **Movement**
-2. **Attack** Ranged:
+> 1. **Movement**
+> 2. **Attack** Ranged:
 
 **COLOSSUS**
-1. **Movement**
-2. **Attack**:
+> 1. **Movement**
+> 2. **Attack**:
 
 ## ITEMS & POWERUPS
---
+Four collectibles can be found hidden thoughout each Level. They are called "Upgrade Cells".
+When finding all 4 Cells of one level, both Fang and Onimaru will recieve a permanent upgrade in one of their skills, that can be accumulated though  the following stages of the game.
+This upgrade is recieved at the moment the last Cell is found.
 
+* Level 1 Upgrades
+  * Fang:
+  * Onimaru:
+
+* Level 2 Upgrades
+  * Fang:
+  * Onimaru:
 
 ***
 
