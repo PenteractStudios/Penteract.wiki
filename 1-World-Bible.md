@@ -187,4 +187,4 @@ _The exit door is opened after closing the tutorial._
 ## 5. FIND POWERUP 3
 
 ## 9. TUTORIALS and POWERUPS
-![](https://media.discordapp.net/attachments/834110438043418674/849298758344900648/Sin_titulo.png?width=1034&height=677)
+![](https://media.discordapp.net/attachments/772174897362894889/849530880166723614/Layout_text_Tuto__Powerup.png?width=1218&height=676)
