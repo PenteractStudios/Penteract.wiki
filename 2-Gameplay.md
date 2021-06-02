@@ -116,6 +116,8 @@ Even so, some short dialogues will appear during some parts of the game (when fi
 These dialogue windows will not block the game time, as they appear in "resting phases" of the gameplay.  
 The player should be able to advance though them and close them using the spacebar, while playing normally.
 
+### 4. UPGRADES
+
 ***
 
 # Losing
