@@ -1,4 +1,4 @@
-# Story
+# STORY
 Organic life, as we know it, disappeared from the world centuries ago after The Singularity, when machines took over civilization. All that's left are sentient robots with hyper-advanced AIs and their biggest monument to synthetic existence: Penteract City.
 The city is a massive agglomeration of concrete and metal, inhabited by androids and controlled by corporations that manipulate the inner workings of society to benefit the few at the expense of the many.
 In this futuristic dystopia, political governments have ceased to exist. Five mega-corporations (known as The Five) control every social and economic aspect of the society. They are currently competing to be the first to develop the Tesseract technology, an unlimited source of energy that will render batteries and electric plants obsolete. But as the industrial espionage and direct conflicts are escalating quickly, mercenaries are being hired and assassinations are common.
@@ -14,8 +14,8 @@ Fang, an experienced mercenary assassin, and 0-Nimaru, her brawling companion, h
 
 ***
 
-# Characters
-## Player Characters
+# CHARACTERS
+## PLAYER CHARACTERS
 ### Fang
 <img src="https://media.discordapp.net/attachments/801170570255007785/825810173075390494/1hV3z-VNQLIHb0jiSG3ebgTjvkA5NgX91dalla64U_arVXSXtgGDIWWARJaB8nHk.png?width=483&height=675" alt="Fang" height="400"/>
 
@@ -35,7 +35,7 @@ The pay is good, but revenge is better.
 Created by Milibot as bodyguards, 0-NMR models have the only purpose to protect the person (or robot) they are assigned to.
 In the case of 0-Nimaru, he was assigned to Fang as one of the experimental robot-assassins that the corporation was creating. When Fang escaped Milibot’s clutches, she took 0-NMR with her, as his sole purpose is to defend her. She gave him a new coat of paint, a name, and a purpose. From that moment, they became inseparable, watching each other's backs and trusting nobody else.
 
-## Antagonist Forces
+## ANTAGONIST FORCES
 ### Duke
 <img src="https://media.discordapp.net/attachments/801170570255007785/825814262944890890/1iv0u-TzCIWQEZwN3PRK-KeT03H0a6pOe8FRkXLEdlcHAgwy5QQfdfHzCBzwE9bQ.png" alt="Duke" height="400"/>
 
@@ -50,14 +50,14 @@ The CEO of Milibot, rules with an iron fist and no morals, taking out whoever he
 <img src="https://media.discordapp.net/attachments/801170570255007785/825817079113711646/1uMJP0trtgIO3WFagSYoZy7KGoXc14JbNO8hrsjcDy2u-2ZotmHU0lGMzTDorOw.png?width=554&height=677" alt="Milibot2" height="400"/>
 <img src="https://media.discordapp.net/attachments/801170570255007785/825817114388332575/1H3uhf1FGCqmvkKJWIl-blbQW-YBBZaxM4tdaBZu_cDSQ-AtASt41S2hBDEHDsDA.png?width=473&height=676" alt="Milibot3" height="400"/>
 
-## Secondary characters
+## SECONDARY CHARACTERS
 ### Rosamonde
 The CEO of Synthetica -- a “Body and mind” corporation that produces life and chrome for a price. She hires the protagonists to take out Duke in order to stop him from achieving the Tesseract technology. She speaks to Fang and 0-Nimaru over comms during certain sections of the game.
 
 ***
 
 # DIALOGUES
-### 1. INTRO CUTSCENE
+## 1. INTRO CUTSCENE
 `SKIP BUTTON >>`
 
 **Rosamonde**:  
@@ -154,7 +154,7 @@ _Security is activated (animation, or another kind of scenical feedback)_
 _End of cutscene. Game is activated._  
 _Enemies start spawning and Duke exits the scene walking._
 
-### 2. CHARACTER SWITCH TUTORIAL
+## 2. CHARACTER SWITCH TUTORIAL
 This dialogue appears right after clearing the first encounter.
 
 **Fang**:  
@@ -172,7 +172,7 @@ _The exit door is opened after closing the tutorial._
 **Onimaru**:  
 > Ready for action.
 
-### 3. FIND POWERUP 1
+## 3. FIND POWERUP 1
 `Tutorial Upgrades 1/3 shows up.`
 
 **Onimaru**:  
@@ -182,9 +182,9 @@ _The exit door is opened after closing the tutorial._
 > It seems some strange kind of energy container…  
 > This might become useful if we find some more.
 
-### 4. FIND POWERUP 2
+## 4. FIND POWERUP 2
 
-### 5. FIND POWERUP 3
+## 5. FIND POWERUP 3
 
-### 9. TUTORIALS
+## 9. TUTORIALS and POWERUPS
 ![](https://media.discordapp.net/attachments/834110438043418674/849298758344900648/Sin_titulo.png?width=1034&height=677)
