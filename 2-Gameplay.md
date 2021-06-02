@@ -45,8 +45,8 @@ When finding all 4 Cells of one level, both Fang and Onimaru will recieve a perm
 This upgrade is recieved at the moment the last Cell is found.
 
 * Level 1 Upgrades
-  * Fang:
-  * Onimaru:
+  * Fang: Dash hurts enemies that it touches.
+  * Onimaru: 
 
 * Level 2 Upgrades
   * Fang:
