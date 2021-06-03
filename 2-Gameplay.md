@@ -24,18 +24,26 @@
 > 4. **Crowd Control**: Push enemies backwards. Long / Low damage / Enemy movement reduction / Long cooldown.
 > 5. **Special**: TBD.
 
+* Controls
+> **Movement**: WASD / Left Joystick  
+> **Aim**: Mouse / Right Joystick  
+> **Shoot**: LMB  
+> **Dash/Shield**: RMB  
+> **CC**: Q  
+> **Special**: E  
+
 ## ENEMY SKILLS
 
 * **GRUNT**
-> 1. **Movement**: Slightly slower than Fang.
-> 2.1. **Melee Attack**: 10% health damage (Only melee Grunts).
-> 2.2. **Ranged Attack**: (Only ranged Grunts).
+> 1. **Movement**: Slightly slower than Fang.  
+> 2.1. **Melee Attack**: 10% health damage (Only melee Grunts).  
+> 2.2. **Ranged Attack**: (Only ranged Grunts).  
 
-**SPECIAL**
+* **SPECIAL**
 > 1. **Movement**
 > 2. **Attack** Ranged:
 
-**COLOSSUS**
+* **COLOSSUS**
 > 1. **Movement**
 > 2. **Attack**:
 
