@@ -21,7 +21,7 @@
 > 1. **Movement**: Slow speed.
 > 2. **Shoot**: Machinegun. Low Damage / High Firerate / Hold to fire.
 > 3. **Shield**: Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown.
-> 4. **Crowd Control**: Push enemies backwards. Long / Low damage / Enemy movement reduction / Long cooldown.
+> 4. **Crowd Control**: Forward energy blast that push enemies backwards. Cone / Long / Low damage / Enemy movement reduction / Long cooldown.
 > 5. **Special**: TBD.
 
 * Controls
@@ -54,7 +54,7 @@ This upgrade is recieved at the moment the last Cell is found.
 
 * Level 1 Upgrades
   * Fang: Dash hurts enemies that it touches.
-  * Onimaru: 
+  * Onimaru: Shield bounces bullets.
 
 * Level 2 Upgrades
   * Fang:
