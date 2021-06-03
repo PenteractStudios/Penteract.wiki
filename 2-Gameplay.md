@@ -14,14 +14,14 @@
 > 1. **Movement**: Fast speed.
 > 2. **Shoot**: Dual handguns. High damage / Low Firerate / Hold to fire.
 > 3. **Dash**: Moves forward fast. Long Distance / Low Cooldown / Dashing through enemies damages them.
-> 4. **Crowd Control**: PEM in an area. Stun / Damage increase to enemies / Long Cooldown.
+> 4. **PEM Field**: PEM in an area. Stun / Long Cooldown.
 > 5. **Special**: 360º shooting. Fang becomes stationary, does 3 twists and shoots in every direction.
 
 * **0-NIMARU**
 > 1. **Movement**: Slow speed.
 > 2. **Shoot**: Machinegun. Low Damage / High Firerate / Hold to fire.
 > 3. **Shield**: Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown.
-> 4. **Crowd Control**: Forward energy blast that push enemies backwards. Cone / Long / Low damage / Enemy movement reduction / Long cooldown.
+> 4. **Energy Blast**: Forward energy blast that push enemies backwards. Cone / Long / Low damage / Long cooldown.
 > 5. **Special**: Machinegun Overcharge. Oni becomes stationary (rotation too), shoots an increased amount of bullets, faster and more damage.
 
 * Controls
@@ -49,12 +49,12 @@ When finding all 4 Cells of one level, both Fang and Onimaru will recieve a perm
 This upgrade is recieved at the moment the last Cell is found.
 
 * Level 1 Upgrades
-  * Fang: Dash hurts enemies that it touches.
-  * Onimaru: Shield bounces bullets.
+  * Fang: Dash - hurts enemies that it touches.
+  * Onimaru: Shield - bounces bullets.
 
 * Level 2 Upgrades
-  * Fang:
-  * Onimaru:
+  * Fang: PEM Field - Damage increase to enemies affected
+  * Onimaru: Energy Blast - Damage increase to enemies affected
 
 ***
 
