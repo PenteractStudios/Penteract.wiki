@@ -15,7 +15,7 @@
 > 2. **Shoot**: Dual handguns. High damage / Low Firerate / Hold to fire.
 > 3. **Dash**: Moves forward fast. Long Distance / Low Cooldown / Dashing through enemies damages them.
 > 4. **Crowd Control**: PEM in an area. Stun / Damage increase to enemies / Long Cooldown.
-> 5. **Special**: TBD.
+> 5. **Special**: 360º shooting. Fang becomes stationary, does 3 twists and shoots in every direction
 
 * **0-NIMARU**
 > 1. **Movement**: Slow speed.
@@ -42,10 +42,6 @@
 * **SPECIAL**
 > 1. **Movement**
 > 2. **Attack** Ranged:
-
-* **COLOSSUS**
-> 1. **Movement**
-> 2. **Attack**:
 
 ## ITEMS & POWERUPS
 Four collectibles can be found hidden thoughout each Level. They are called "Upgrade Cells".
