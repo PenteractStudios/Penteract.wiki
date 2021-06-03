@@ -135,4 +135,4 @@ The Upgrades windows appear in the same place as the Tutorials, but behave like 
 ***
 
 # LOSING
---
+QUan et maten un personatge, no pots tornar a ell fins que s'hagi curat del tot. SI el 2n personatge també mor, lose.
