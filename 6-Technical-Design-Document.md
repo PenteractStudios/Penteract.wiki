@@ -2,7 +2,7 @@
 ## Character Skills
 **1. Fang - Dash**  
 A trail effect must be added following Fang's movement when using the Dash.  
-Fang must be invulnerable when dashing. Deactivate collisions when in dash state.  
+Fang must be invulnerable when dashing. Deactivate collisions when in dash state. Might be achieved with an if_statement inside OnCollision.  
 Ensure tat no damage is recieved while dashing, and can dash through lasers.  
 The player can only be able to dash inside the nav mesh. Any obstacles shortens the dash, and they cannot be trespassed.  
 Design Team is considering adding a dash animation pose.  
