@@ -3,18 +3,18 @@
 **1. Fang - Dash**  
 A trail effect must be added following Fang's movement when using the Dash.  
 Fang must be invulnerable when dashing. Deactivate collisions when in dash state. Might be achieved with an if_statement inside OnCollision.  
-Ensure tat no damage is recieved while dashing, and can dash through lasers.  
-The player can only be able to dash inside the nav mesh. Any obstacles shortens the dash, and they cannot be trespassed.  
-Design Team is considering adding a dash animation pose.  
+Ensure that no damage is recieved while dashing, and can dash through lasers.  
+The player can only be able to dash inside the nav mesh. Any obstacles shortens the dash, and cannot jump over non-navmesh space.  
 Cooldown: 2 seconds _(needs testing)_  
+_(Design Team is considering adding a dash animation pose.)_  
 
 **2. Fang - EMP Field**  
 The field is represented using particles: A hemispherical electic field that grows from Fang to a certain radius.  
 The interaction is performed using a Kinematic Sphere Collider, part of the Player (or Fang) GameObject.  
-This collider is created with radius 0. On activating the ability, it expands the collider radius, so it grows to the max range.  
-The particles effect and the collider radius must grow at the same speed, if the particles effect is not instantaneous.  
+This collider is created with radius 0. On activating the ability, it expands the collider radius, so it grows to the max range, and returns to 0 when the skill finishes.  
+The particles effect and the collider radius must grow at the same speed. _(Only if the particles effect is not instantaneous, Design Team is considering this.)_  
 The collider must interact with enemies and enemy bullets, so a new Collision Layer might be necessary.  
-Enemies will need a new state: Stunned. In this state, they become static for some seconds. More details on this in next chapter.  
+Enemies will need a new state: **Stunned**. In this state, they become static for some seconds. More details on this in next chapter.  
 Cooldown: 7 seconds _(needs testing)_  
 
 **3. Fang - Ultimate**  
@@ -28,9 +28,9 @@ The bullets do not appear at the same time:
 * The total rotation for each burst is 540º (360+180).
 * A new bullet will appear every 5 degrees of rotation. _(needs testing to define the appropiate angle)_
 
-The duration of the animation and the bullet generation must match.  
+The duration of the animation and the bullet generation time must match.  
 It is not necessary that the bullet generation matches the animation at every frame.  
-The bullets (and their trails) should not be generated at the center position of Fang's GameObject, but at a certain radius of it, more or less matching the radius of Fang's arms during the animation.  
+The bullets (and their trails) should not be generated at the center position of Fang's GameObject, but at a certain radius of it, more or less matching the radius of Fang's arms during the animation ("average" radius of the arms on the animation).  
 Cooldown: 15 seconds _(needs testing)_  
 
 
