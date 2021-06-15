@@ -9,13 +9,15 @@ Cooldown: 2 seconds _(needs testing)_
 _(Design Team is considering adding a dash animation pose.)_  
 
 **2. Fang - EMP Field**  
-The field is represented using particles: A hemispherical electic field that grows from Fang to a certain radius.  
+The field is represented using particles: A hemispherical electic field that grows from Fang to a certain radius. 
+_TO DEFINE: Particle Effects_  
 The interaction is performed using a Kinematic Sphere Collider, part of the Player (or Fang) GameObject.  
 This collider is created with radius 0. On activating the ability, it expands the collider radius, so it grows to the max range, and returns to 0 when the skill finishes.  
 The particles effect and the collider radius must grow at the same speed. _(Only if the particles effect is not instantaneous, Design Team is considering this.)_  
 The collider must interact with enemies and enemy bullets, so a new Collision Layer might be necessary.  
 Enemies will need a new state: **Stunned**. In this state, they become static for some seconds. More details on this in next chapter.  
 Cooldown: 7 seconds _(needs testing)_  
+Full body animation.  
 
 **3. Fang - Ultimate**  
 Bullets are spawned from the Player in a 360º AoE, hitting all enemies in the area.  
@@ -32,8 +34,28 @@ The duration of the animation and the bullet generation time must match.
 It is not necessary that the bullet generation matches the animation at every frame.  
 The bullets (and their trails) should not be generated at the center position of Fang's GameObject, but at a certain radius of it, more or less matching the radius of Fang's arms during the animation ("average" radius of the arms on the animation).  
 Cooldown: 15 seconds _(needs testing)_  
+Full body animation.  
 
+**4. Onimaru - Shield**  
+An enery shield apears in front of Onimaru.  
+A GameObject child of Onimaru that contains a mesh, collider, and particle effects.  
+The default state of the Shield GameObject is "deactivated", and scaled to 0.  
+On skill activation, the Shield object is activated and grows to proper size.  
+_TO DEFINE: Shield mesh shape_  
+_TO DEFINE: Collider shape_  
+_TO DEFINE: Particle Effects_  
+Cooldown: 7 seconds _(needs testing)_  
+Secondary animations: Shield, Shield+Shoot.  
 
+**5. Onimaru - Energy Blast**  
+A 30º cone AoE originating at Onimaru's left arm that pushes back enemies. _(Angle and height of the cone needs balancing.)_  
+Any enemy caught in the cone is pushed back. Direction = (enemyOrigin - coneOrigin). Distance = constant _(needs balancing)_.  
+Does a bit of damage (30-50% of shot damage). _(Design Team is considering including this or not)._  
+Cooldown: 7 seconds _(needs testing)_  
+Secondary animations: Energy blast, Energy Blast+Shoot.  
+
+> 4. **Energy Blast**: Forward energy blast that push enemies backwards. Cone / Long / Low damage / Long cooldown.
+> 5. **Ultimate**: Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an increased amount of bullets that are faster and deal
 
 
 New enemy state: Stunned: Cannot move/attack. Electical particles around its body¿?¿?¿ Another color texture like hurt.
