@@ -35,7 +35,7 @@ Disable any player movement or rotation.
 > 3. **Shield**: Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown.
 
 > 4. **Energy Blast**: Forward energy blast that push enemies backwards. Cone / Long / Low damage / Long cooldown.
-> 5. **Ultimate**: Machinegun Overcharge. Oni becomes stationary (rotation too), shoots an increased amount of bullets, faster and more damage.
+> 5. **Ultimate**: Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an increased amount of bullets that are faster and deal more damage.
 
 * Controls
 > **Movement**: WASD / Left Joystick  
