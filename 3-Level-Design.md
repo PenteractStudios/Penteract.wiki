@@ -50,6 +50,9 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 
 
 ## Level 1 - SECURITY
+![Security Encounter 1](https://cdn.discordapp.com/attachments/834110438043418674/854812346010828800/Captura.PNG)
+![Security Encounter 2](https://cdn.discordapp.com/attachments/834110438043418674/854812517871779920/Captura.PNG)
+![Security Encounter 3](https://cdn.discordapp.com/attachments/834110438043418674/854812680072986624/Captura.PNG)
 
 ***
 
