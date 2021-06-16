@@ -73,6 +73,10 @@ Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an incre
 
 ***
 
+## Enemy Skills
+
+***
+
 ## Enemy States  
 **1. Moving**  
 
@@ -84,3 +88,11 @@ Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an incre
 Cannot move or attack. All the AI of the enemy is cancelled.  
 _TO DEFINE:_ Electical particles around its body.  
 _TO DEFINE:_ Another albedo overlay color will be added when the enemy is at this state.  
+
+***
+
+## Environment Traps
+**1. Lasers**  
+_TO DEFINE: Particle Effects_
+The laser beam will have a collider that will deal damage over time, similar to Fang's Ultimate.
+**2. Fire Floor**  
