@@ -82,6 +82,15 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 
 ***
 
+***
+
+***
+
+***
+
+***
+
+***
 
 
 
