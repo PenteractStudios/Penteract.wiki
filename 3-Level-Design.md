@@ -113,26 +113,26 @@ INTERACTION:
 ***
 
 ***
-Transport Area the platforms draw inwards, closing the exits of the area and forcing the player to undertake the encounter.
+> Transport Area the platforms draw inwards, closing the exits of the area and forcing the player to undertake the encounter.
 
-**CUTSCENE - Boss Fleeing**  
-Camera interaction, pans to the Boss. Duke grumbles about the pesky litter chasing after him and calls the guards. -> See Boss going into Factory  
-Lasers activate and enemies appear - starts the fifth encounter.
+> **CUTSCENE - Boss Fleeing**  
+> Camera interaction, pans to the Boss. Duke grumbles about the pesky litter chasing after him and calls the guards. -> See Boss going into Factory  
+> Lasers activate and enemies appear - starts the fifth encounter.
 
-After defeating all the enemies, the factory door will open and a cutscene will trigger.
+> After defeating all the enemies, the factory door will open and a cutscene will trigger.
 
-### 1.4 - CUTSCENE - Opening the factory
-Once the encounter is finished and Fang/0-NMR approaches the factory door, cutscene is triggered.
- 
-## Level 2: Factory
+> ### 1.4 - CUTSCENE - Opening the factory
+> Once the encounter is finished and Fang/0-NMR approaches the factory door, cutscene is triggered.
+>  
+> ## Level 2: Factory
 
 
 
-### 1. Elevator
+> ### 1. Elevator
 
-### 2. Catwalks
+> ### 2. Catwalks
 
-### 3. Fabrication
+> ### 3. Fabrication
 
-## Final Boss
---
+> ## Final Boss
+
