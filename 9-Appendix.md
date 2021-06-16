@@ -94,3 +94,27 @@ The numbers are obviously a first idea that needs to be tested and can completel
 - Shield + disengage = bull rush. It uses the propulsion engine to charge forward knocking enemies away and causing more damage than disengage, and even more on slammed enemies; Invulnerable during rush; rush distance – 15 units; 10s cooldown.
 - Circle right joystick -> shield = electromagnetic pulse; 6-unit radius; paralyses 1s and causes DOT (4s); 8s cooldown.
 - 3xshot = cannon. The third shot can be maintained, and while doing it you charge the cannon beam. The more you charge --the longer and-- wider the cannon shot is. Max. charge 3s; all screen; width- 1-3 units; damage- from Fang's to 2xFang's. 
+
+> Transport Area the platforms draw inwards, closing the exits of the area and forcing the player to undertake the encounter.
+
+> **CUTSCENE - Boss Fleeing**  
+> Camera interaction, pans to the Boss. Duke grumbles about the pesky litter chasing after him and calls the guards. -> See Boss going into Factory  
+> Lasers activate and enemies appear - starts the fifth encounter.
+
+> After defeating all the enemies, the factory door will open and a cutscene will trigger.
+
+> ### 1.4 - CUTSCENE - Opening the factory
+> Once the encounter is finished and Fang/0-NMR approaches the factory door, cutscene is triggered.
+>  
+> ## Level 2: Factory
+
+
+
+> ### 1. Elevator
+
+> ### 2. Catwalks
+
+> ### 3. Fabrication
+
+> ## Final Boss
+
