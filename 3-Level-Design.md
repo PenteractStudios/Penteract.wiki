@@ -1,6 +1,6 @@
 # DIALOGUES, CUTSCENES and TUTORIALS
-![](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)
-
+![](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)  
+Find the dialogues text and explanations here: [World Bible Page](https://github.com/PenteractStudios/Penteract/wiki/1-World-Bible)
 ***
 
 # ENCOUNTERS
