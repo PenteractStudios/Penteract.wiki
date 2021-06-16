@@ -71,8 +71,12 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Phase 2: Same as before, each laser lasting 4s, but one laser activation every 2 seconds. That way from the second activation onwards, there's always 2 lasers activated.
 * Phase 3: Five pairs - AB, AC, CD, BD, BC. One random pair is activated during 2 seconds, then 1 second pause, and then another random pair is activated for 2 seconds. The same pair can be repeated consecutively.
 
-
 ***
+
+# LEVEL 1 BLOCKOUT
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/834175835446837279/unknown.png" alt="Level 1 Blockout 1" width="40%"/>
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/834176608532561940/unknown.png" alt="Level 1 Blockout 2" width="24%"/>
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/834177002587029535/unknown.png" alt="Level 1 Blockout 3" width="34%"/>
 
 ***
 
@@ -98,7 +102,7 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 
 ### 1.1 - Leisure Area
 
-![](https://cdn.discordapp.com/attachments/834110438043418674/834175835446837279/unknown.png)
+
 
 #### 1.1.2 - FIRST ENCOUTER - Plaza
 ![](https://media.discordapp.net/attachments/801170570255007785/834575974766608394/unknown.png?width=995&height=677)
@@ -110,11 +114,11 @@ INTERACTION:
 * The door that hides the secret can be destroyed shooting at it.
 
 ### 1.2 - Transport Area
-![](https://cdn.discordapp.com/attachments/834110438043418674/834176608532561940/unknown.png)  
+ 
 the platforms draw inwards, closing the exits of the area and forcing the player to undertake the encounter.<br/>
 
 ### 1.3 - Security Area
-![](https://cdn.discordapp.com/attachments/834110438043418674/834177002587029535/unknown.png)
+
 
 #### 1.3.1 -FOURTH ENCOUTER - Checkpoint bridge
 ![](https://media.discordapp.net/attachments/834110438043418674/841751195890221086/Sin_titulo.png?width=608&height=676)
