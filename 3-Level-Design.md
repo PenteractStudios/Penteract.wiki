@@ -32,8 +32,8 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Wave 2 starts when all enemies of wave 1 are killed
 
 **Wave 2 as "Constant Wave":**
-* 4 Grunts spawns every some seconds (max 28)
-* 2 Ranged spawns every some seconds (max 14)
+* 4 Grunts spawns every 10 seconds (max 28) _(time needs balancing)_
+* 2 Ranged spawns every 10 seconds (max 14) _(time needs balancing)_
 * Each enemy spawns at a random location inside the combat area
 
 ## Level 1 - SECURITY BRIDGE
