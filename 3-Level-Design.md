@@ -1,3 +1,16 @@
+
+# BLOCKOUTS
+## LEVEL 1
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/834175835446837279/unknown.png" alt="Level 1 Blockout 1" width="40%"/>
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/834176608532561940/unknown.png" alt="Level 1 Blockout 2" width="24%"/>
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/834177002587029535/unknown.png" alt="Level 1 Blockout 3" width="34%"/>
+
+## LEVEL 2
+![Factory Blockout](https://cdn.discordapp.com/attachments/834110438043418674/849687903235473478/Lvl2Mockupwl.png)
+
+
+***
+
 ### Chart Legend
 [Chart - Google Drive Link](https://docs.google.com/presentation/d/1MEmgJrXYazNmTEdSZZaPIdhTU02CA7NnWhUUy71W7Yg/edit?usp=sharing)
 
@@ -6,6 +19,10 @@
 # DIALOGUES, CUTSCENES and TUTORIALS
 ![Dialogues Graph](https://cdn.discordapp.com/attachments/834110438043418674/854780322805841950/Captura.PNG)  
 Find the dialogues text and explanations here: [World Bible Page](https://github.com/PenteractStudios/Penteract/wiki/1-World-Bible)
+
+INTERACTION:
+* The door that hides the secret can be destroyed shooting at it.
+
 ***
 
 # ENCOUNTERS
@@ -17,12 +34,14 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Wave 2 starts when all enemies of wave 1 are killed
 * Wave 3 starts when all enemies of wave 2 are killed
 
+
 ## Level 1 - CAFETERIA
 ![Cafeteria Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854780819745931272/Captura.PNG)
 
 **Waves:**
 * Wave 1 starts on Trigger Collision
 * Wave 2 starts when all enemies of wave 1 are killed
+
 
 ## Level 1 - TRANSPORT
 ![Transport Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854785472303333426/Captura.PNG)
@@ -32,9 +51,10 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Wave 2 starts when all enemies of wave 1 are killed
 
 **Wave 2 as "Constant Wave":**
-* 4 Grunts spawns every 10 seconds (max 28) _(time needs balancing)_
-* 2 Ranged spawns every 10 seconds (max 14) _(time needs balancing)_
-* Each enemy spawns at a random location inside the combat area
+* 4 Grunts spawn every 10 seconds (max 28) _(time needs balancing)_
+* 2 Ranged spawn every 10 seconds (max 14) _(time needs balancing)_
+* Each enemy spawns at a random location inside the combat area.
+
 
 ## Level 1 - SECURITY BRIDGE
 ![Security Bridge Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854789260980256808/Captura.PNG)
@@ -50,6 +70,11 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Lasers are activated in this order D->C->B->A, with a 0.5 seconds offset between each. _(time needs balancing)_
 * Beams and pauses have the same time offset, making the lasers act like a wave, kind of pulling the player backwards.
 
+## Level 1 - SECURITY BRIDGE BONUS
+![Security Bridge Bonus Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854828790005497876/Captura.PNG)
+
+**Waves:**
+* Wave 4 starts on Trigger Collision, only if the player has collected the Pickup
 
 ## Level 1 - SECURITY
 <img src="https://cdn.discordapp.com/attachments/834110438043418674/854812346010828800/Captura.PNG" alt="Security Encounter 1" width="30%"/>
@@ -73,11 +98,6 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 
 ***
 
-# LEVEL 1 BLOCKOUT
-<img src="https://cdn.discordapp.com/attachments/834110438043418674/834175835446837279/unknown.png" alt="Level 1 Blockout 1" width="40%"/>
-<img src="https://cdn.discordapp.com/attachments/834110438043418674/834176608532561940/unknown.png" alt="Level 1 Blockout 2" width="24%"/>
-<img src="https://cdn.discordapp.com/attachments/834110438043418674/834177002587029535/unknown.png" alt="Level 1 Blockout 3" width="34%"/>
-
 ***
 
 ***
@@ -93,42 +113,11 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 ***
 
 ***
+Transport Area the platforms draw inwards, closing the exits of the area and forcing the player to undertake the encounter.
 
-***
-
-
-
-
-
-### 1.1 - Leisure Area
-
-
-
-#### 1.1.2 - FIRST ENCOUTER - Plaza
-![](https://media.discordapp.net/attachments/801170570255007785/834575974766608394/unknown.png?width=995&height=677)
-
-#### 1.1.3 - SECOND ENCOUTER - Shopping area
-![](https://cdn.discordapp.com/attachments/801170570255007785/836922651914141746/2ndEncounter.JPG)
-
-INTERACTION:
-* The door that hides the secret can be destroyed shooting at it.
-
-### 1.2 - Transport Area
- 
-the platforms draw inwards, closing the exits of the area and forcing the player to undertake the encounter.<br/>
-
-### 1.3 - Security Area
-
-
-#### 1.3.1 -FOURTH ENCOUTER - Checkpoint bridge
-![](https://media.discordapp.net/attachments/834110438043418674/841751195890221086/Sin_titulo.png?width=608&height=676)
-
-#### 1.3.2 - FIFTH ENCOUTER - Factory Door
 **CUTSCENE - Boss Fleeing**  
 Camera interaction, pans to the Boss. Duke grumbles about the pesky litter chasing after him and calls the guards. -> See Boss going into Factory  
 Lasers activate and enemies appear - starts the fifth encounter.
-
-![](https://cdn.discordapp.com/attachments/801170570255007785/839181056934543370/security.PNG)
 
 After defeating all the enemies, the factory door will open and a cutscene will trigger.
 
@@ -137,7 +126,7 @@ Once the encounter is finished and Fang/0-NMR approaches the factory door, cutsc
  
 ## Level 2: Factory
 
-![](https://cdn.discordapp.com/attachments/834110438043418674/849687903235473478/Lvl2Mockupwl.png)
+
 
 ### 1. Elevator
 
