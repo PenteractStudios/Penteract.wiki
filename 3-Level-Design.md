@@ -1,10 +1,19 @@
+### Chart Legend
+![Chart legend](https://cdn.discordapp.com/attachments/834110438043418674/854777467537588264/Captura.PNG)
+
 # DIALOGUES, CUTSCENES and TUTORIALS
-![](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)  
+![Dialogues Graph](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)  
 Find the dialogues text and explanations here: [World Bible Page](https://github.com/PenteractStudios/Penteract/wiki/1-World-Bible)
 ***
 
 # ENCOUNTERS
 ## Level 1 - PLAZA
+![Plaza Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854778145235927060/Captura.PNG)
+
+**Waves:**
+* Wave 1 starts on trigger condition: Triggers after the initial cutscene is finished, when the player closes the Controls Tutorial.
+* Wave 2 starts when all enemies of wave 1 are killed
+* Wave 3 starts when all enemies of wave 2 are killed
 ## Level 1 - CAFETERIA
 ## Level 1 - TRANSPORT
 ## Level 1 - SECURITY BRIDGE
