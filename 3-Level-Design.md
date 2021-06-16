@@ -2,7 +2,7 @@
 ![Chart legend](https://cdn.discordapp.com/attachments/834110438043418674/854777467537588264/Captura.PNG)
 
 # DIALOGUES, CUTSCENES and TUTORIALS
-![Dialogues Graph](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)  
+![Dialogues Graph](https://cdn.discordapp.com/attachments/834110438043418674/854780322805841950/Captura.PNG)  
 Find the dialogues text and explanations here: [World Bible Page](https://github.com/PenteractStudios/Penteract/wiki/1-World-Bible)
 ***
 
@@ -14,9 +14,38 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Wave 1 starts on trigger condition: Triggers after the initial cutscene is finished, when the player closes the Controls Tutorial.
 * Wave 2 starts when all enemies of wave 1 are killed
 * Wave 3 starts when all enemies of wave 2 are killed
+
 ## Level 1 - CAFETERIA
+![Cafeteria Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854780819745931272/Captura.PNG)
+
+**Waves:**
+* Wave 1 starts on Trigger Collision
+* Wave 2 starts when all enemies of wave 1 are killed
+
 ## Level 1 - TRANSPORT
+![Transport Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854785472303333426/Captura.PNG)
+
+**Waves:**
+* Wave 1 starts on Trigger Collision
+* Wave 2 starts when all enemies of wave 1 are killed
+
+**Wave 2 as "Constant Wave":**
+* 4 Grunts spawns every some seconds (max 28)
+* 2 Ranged spawns every some seconds (max 14)
+* Each enemy spawns at a random location inside the combat area
+
 ## Level 1 - SECURITY BRIDGE
+![Security Bridge Encounter](https://cdn.discordapp.com/attachments/834110438043418674/854789260980256808/Captura.PNG)
+
+**Waves:**
+* Wave 1 starts on Trigger Collision
+* Wave 2 starts when 2 enemies are left from wave 1
+* Wave 3 starts when 4 enemies OR 2 ranged enemies are left from wave 2
+
+**Lasers:**
+* Lasers activate on Trigger Collision
+
+
 ## Level 1 - SECURITY
 
 ***
