@@ -110,7 +110,6 @@ The CEO of Synthetica -- a “Body and mind” corporation that produces life an
 
 **Fang**:  
 > _Sigh…_ You and your military mind should try to enjoy the thrill sometime.  
-**Fang**:  
 > Anyway. Let’s do this.
 
 _Fang advances to the Plaza and finds Duke making his way out._  
