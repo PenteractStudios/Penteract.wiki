@@ -1,7 +1,23 @@
-# General Information
+# Dialogues
+![](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)
 
+***
 
+# Encounters
 ## Level 1 - Bridge
+
+***
+
+***
+
+***
+
+***
+
+***
+
+
+
 
 [Diagram](https://docs.google.com/presentation/d/1MEmgJrXYazNmTEdSZZaPIdhTU02CA7NnWhUUy71W7Yg/edit?usp=sharing)
 
