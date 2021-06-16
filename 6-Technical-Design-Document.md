@@ -1,10 +1,13 @@
 # TDD
+
+***
+
 ## Character Skills
 **1. Fang - Dash**  
 A stretch trail effect must be added following Fang's movement when using the Dash.  
 No new animations.  
 Cooldown: 2 seconds _(needs testing)_  
-Effects Duration: Instantaneous
+Skill Active Time: Instantaneous
 
 Fang must be invulnerable when dashing. Deactivate collisions when in dash state. Might be achieved with an if_statement inside OnCollision.  
 Ensure that no damage is recieved while dashing, and can dash through lasers.  
@@ -14,9 +17,9 @@ The player can only be able to dash inside the nav mesh. Any obstacles shortens 
 Similar particle effect as switch. _(Ideally, sphere mesh as a particle, but might be not necessary)._  
 Full body animation.  
 Cooldown: 7 seconds _(needs testing)_  
-Effects Duration: Instantaneous
+Skill Active Time: Instantaneous
 
-The field is represented using particles: A hemispherical electic field that grows from Fang to a certain radius.  
+The field is represented using particles: A hemispherical electic field that grows from Fang's center to a certain radius.  
 The interaction is performed using a Kinematic Sphere Collider, part of the Player (or Fang) GameObject, or a child of it.  
 This collider is created with radius 0. When activating the ability, it expands the collider to the radius of effect, and returns to 0 when the skill finishes.  
 This expansion can be instantaneous, no deltaTime is needed for the radius growth, but the expansion moment shuld make sense with the particles, so a timing delay might be needed.  
@@ -29,37 +32,55 @@ Enemies will need a new state: **Stunned**. In this state, they become static fo
 Particles with spherical emmitter, with shot effects in every direction.
 Full body animation.  
 Cooldown: 15 seconds _(needs testing)_  
-Effects Duration: 2 seconds _(needs testing)_  
+Skill Active Time: 2 seconds _(needs testing)_  
 
 Another Kinematic Sphere Collider will be needed for this ability. Maybe it is possible to reuse the same Collider as in EMP Field.  
-It will also work similarly: will start at radius 0, expand while the skill is activated, remain there for the effects duration, and return to 0 when finishes.  
+It will also work similarly: will start at radius 0, expand while the skill is activated, remain there for the active time, and return to 0 when finishes.  
 Enemy Bullets will also be destroyed when colliding with it. _(Design Team is considering this)_  
 Enemies inside it will take big amout of damage over time spans of 0.5 seconds.  
 For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Onimaru's Ultimate).  
 
 **4. Onimaru - Shield**  
-An enery shield apears in front of Onimaru.  
-A GameObject child of Onimaru that contains a mesh, collider, and particle effects.  
+_TO DEFINE: Particle Effects_  
+Secondary animations: Shield, Shield+Shoot.  
+Cooldown: 7 seconds _(needs testing)_  
+Skill Active Time: 5 seconds _(needs testing)_  
+
+An energy shield mesh apears in front of Onimaru, originating at its left arm.  
+A GameObject child of Onimaru that contains the mesh, collider, and particle effects.  
 The default state of the Shield GameObject is "deactivated", and scaled to 0.  
 On skill activation, the Shield object is activated and grows to proper size.  
+The Material of the mesh should have lighting reactions disabled. _(<-Nil)_  
 _TO DEFINE: Shield mesh shape_  
 _TO DEFINE: Collider shape_  
-_TO DEFINE: Particle Effects_  
-Cooldown: 7 seconds _(needs testing)_  
-Secondary animations: Shield, Shield+Shoot.  
+Melee enemies can walk through the shield (if the shield mesh is big enough to pretrude the Onmiaru Agent space).  
+Any attack (melee or range) impacting the shield does 0 damage to the player.  
+Bullets will be destroyed, melee attack colliders will be disabled too.
 
 **5. Onimaru - Energy Blast**  
-A 30º cone AoE originating at Onimaru's left arm that pushes back enemies. _(Angle and height of the cone needs balancing.)_  
-Any enemy caught in the cone is pushed back. Direction = (enemyOrigin - coneOrigin). Distance = constant _(needs balancing)_.  
-Does a bit of damage (30-50% of shot damage). _(Design Team is considering including this or not)._  
 _TO DEFINE: Particle Effects_  
-Cooldown: 7 seconds _(needs testing)_  
 Secondary animations: Energy blast, Energy Blast+Shoot.  
+Cooldown: 7 seconds _(needs testing)_  
+Skill Active Time: Instantaneous
 
+A 30º cone AoE originating at Onimaru's left arm that pushes back enemies. _(Angle and height of the cone needs balancing.)_  
+Any enemy caught in the cone is pushed back. PushBackDirection = (enemyOrigin - coneOrigin). PushBackDistance = constant _(needs balancing)_.  
+Does a bit of damage (30-50% of shot damage). _(Design Team is considering including this or not)._  
 
-> 5. **Ultimate**: Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an increased amount of bullets that are faster and deal
-
+**6. Onimaru - Ultimate**  
+_TO DEFINE COMPLETLY._  
+Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an increased amount of bullets that are faster and deal  
 
 ***
 
-New enemy state: Stunned: Cannot move/attack. Electical particles around its body¿?¿?¿ Another color texture like hurt.
+## Enemy States  
+**1. Moving**  
+
+**2. Attacking**  
+
+**3. Death**  
+
+**4. Stunned**  
+Cannot move or attack. All the AI of the enemy is cancelled.  
+_TO DEFINE:_ Electical particles around its body.  
+_TO DEFINE:_ Another albedo overlay color will be added when the enemy is at this state.  
