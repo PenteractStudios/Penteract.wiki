@@ -2,49 +2,40 @@
 ## Character Skills
 **1. Fang - Dash**  
 A stretch trail effect must be added following Fang's movement when using the Dash.  
+No new animations.  
+Cooldown: 2 seconds _(needs testing)_  
+Effects Duration: Instantaneous
+
 Fang must be invulnerable when dashing. Deactivate collisions when in dash state. Might be achieved with an if_statement inside OnCollision.  
 Ensure that no damage is recieved while dashing, and can dash through lasers.  
 The player can only be able to dash inside the nav mesh. Any obstacles shortens the dash, and cannot jump over non-navmesh space.  
-Cooldown: 2 seconds _(needs testing)_  
-_(Design Team is considering adding a dash animation pose.)_  
 
 **2. Fang - EMP Field**  
-The field is represented using particles: A hemispherical electic field that grows from Fang to a certain radius. 
-Similar particle effect as switch. _(Ideally, sphere mesh as a particle)._
-The interaction is performed using a Kinematic Sphere Collider, part of the Player (or Fang) GameObject.  
-This collider is created with radius 0. On activating the ability, it expands the collider radius, so it grows to the max range, and returns to 0 when the skill finishes.  
-
-
-***
-Instant, delay?
-
-The particles effect and the collider radius must grow at the same speed. _(Only if the particles effect is not instantaneous, Design Team is considering this.)_  
-
-***
-
-The collider must interact with enemies and enemy bullets, so a new Collision Layer might be necessary.  
-Enemies will need a new state: **Stunned**. In this state, they become static for some seconds. More details on this in next chapter.  
-Cooldown: 7 seconds _(needs testing)_  
+Similar particle effect as switch. _(Ideally, sphere mesh as a particle, but might be not necessary)._  
 Full body animation.  
+Cooldown: 7 seconds _(needs testing)_  
+Effects Duration: Instantaneous
+
+The field is represented using particles: A hemispherical electic field that grows from Fang to a certain radius.  
+The interaction is performed using a Kinematic Sphere Collider, part of the Player (or Fang) GameObject, or a child of it.  
+This collider is created with radius 0. When activating the ability, it expands the collider to the radius of effect, and returns to 0 when the skill finishes.  
+This expansion can be instantaneous, no deltaTime is needed for the radius growth, but the expansion moment shuld make sense with the particles, so a timing delay might be needed.  
+Consider that the collider can detect collisions when an enemy is barely in contact with it. The radius should be adapted and maybe reduced to make sense with the visual effects.  
+The collider must interact with enemies and enemy bullets, so a new Collision Layer might be necessary.  
+Enemies will become stunned, and bullets will be destroyed.  
+Enemies will need a new state: **Stunned**. In this state, they become static for some seconds. More details on this in next chapter.  
 
 **3. Fang - Ultimate**  
-**RESET** AoE
-
-Bullets are spawned from the Player in a 360º AoE, hitting all enemies in the area.  
-When using this skill, Fang becomes stationary until it ends (no movement, rotation or any other skill including Switch and shooting). This might be achieved cancelling the input that the scripts receive.  
-The bullets do not appear at the same time:  
-* 2 Burst of bullets are generated.  
-* Each new bullet of the burst is generated with a small delay in time.  
-* Each burst starts in the Front direction of the player.  
-* One of the bursts rotates clockwise (adding a positive angle to the next bullet), and the other counter-clockwise (a negative angle).
-* The total rotation for each burst is 540º (360+180).
-* A new bullet will appear every 5 degrees of rotation. _(needs testing to define the appropiate angle)_
-
-The duration of the animation and the bullet generation time must match.  
-It is not necessary that the bullet generation matches the animation at every frame.  
-The bullets (and their trails) should not be generated at the center position of Fang's GameObject, but at a certain radius of it, more or less matching the radius of Fang's arms during the animation ("average" radius of the arms on the animation).  
-Cooldown: 15 seconds _(needs testing)_  
+Particles with spherical emmitter, with shot effects in every direction.
 Full body animation.  
+Cooldown: 15 seconds _(needs testing)_  
+Effects Duration: 2 seconds _(needs testing)_  
+
+Another Kinematic Sphere Collider will be needed for this ability. Maybe it is possible to reuse the same Collider as in EMP Field.  
+It will also work similarly: will start at radius 0, expand while the skill is activated, remain there for the effects duration, and return to 0 when finishes.  
+Enemy Bullets will also be destroyed when colliding with it. _(Design Team is considering this)_  
+Enemies inside it will take big amout of damage over time spans of 0.5 seconds.  
+For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Onimaru's Ultimate).  
 
 **4. Onimaru - Shield**  
 An enery shield apears in front of Onimaru.  
