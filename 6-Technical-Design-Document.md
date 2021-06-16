@@ -93,6 +93,6 @@ _TO DEFINE:_ Another albedo overlay color will be added when the enemy is at thi
 
 ## Environment Traps
 **1. Lasers**  
-_TO DEFINE: Particle Effects_
+_TO DEFINE: Particle Effects_  
 The laser beam will have a collider that will deal damage over time, similar to Fang's Ultimate.  
 **2. Fire Floor**  
