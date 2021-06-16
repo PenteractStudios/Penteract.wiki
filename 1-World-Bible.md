@@ -148,7 +148,7 @@ _Security is activated (animation, or another kind of scenical feedback)_
 > Fang, I thought you never failed a contract. 
 > Get this done!
 
-`>> SKIP GOES HERE`
+`>> SKIP REDIRECTS HERE`
 
 `Tutorial 1 shows up.`
 
