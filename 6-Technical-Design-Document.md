@@ -16,6 +16,7 @@ The player can only be able to dash inside the nav mesh. Any obstacles shortens 
 **2. Fang - EMP Field**  
 Similar particle effect as switch. _(Ideally, sphere mesh as a particle, but might be not necessary)._  
 Full body animation.  
+Full body enemy animation: Stunned.
 Cooldown: 7 seconds _(needs testing)_  
 Skill Active Time: Instantaneous
 
@@ -60,6 +61,7 @@ Bullets will be destroyed, melee attack colliders will be disabled too.
 **5. Onimaru - Energy Blast**  
 _TO DEFINE: Particle Effects_  
 Secondary animations: Energy blast, Energy Blast+Shoot.  
+Full body enemy animation: Pushed Back (Hurt animation will be reused for this).
 Cooldown: 7 seconds _(needs testing)_  
 Skill Active Time: Instantaneous
 
