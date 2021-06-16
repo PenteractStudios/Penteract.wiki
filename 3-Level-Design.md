@@ -1,4 +1,6 @@
 ### Chart Legend
+[Chart - Google Drive Link](https://docs.google.com/presentation/d/1MEmgJrXYazNmTEdSZZaPIdhTU02CA7NnWhUUy71W7Yg/edit?usp=sharing)
+
 ![Chart legend](https://cdn.discordapp.com/attachments/834110438043418674/854777467537588264/Captura.PNG)
 
 # DIALOGUES, CUTSCENES and TUTORIALS
@@ -50,9 +52,25 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 
 
 ## Level 1 - SECURITY
-![Security Encounter 1](https://cdn.discordapp.com/attachments/834110438043418674/854812346010828800/Captura.PNG)
-![Security Encounter 2](https://cdn.discordapp.com/attachments/834110438043418674/854812517871779920/Captura.PNG)
-![Security Encounter 3](https://cdn.discordapp.com/attachments/834110438043418674/854812680072986624/Captura.PNG)
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/854812346010828800/Captura.PNG" alt="Security Encounter 1" width="30%"/>
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/854812517871779920/Captura.PNG" alt="Security Encounter 2" width="30%"/>
+<img src="https://cdn.discordapp.com/attachments/834110438043418674/854812680072986624/Captura.PNG" alt="Security Encounter 3" width="30%"/>
+
+**Waves:**
+* Wave 1 starts on Trigger Collision
+* Wave 2 starts when 2 enemies are left from wave 1
+* Wave 3 starts when 4 enemies OR 2 ranged enemies are left from wave 2
+
+**Lasers:**
+* Lasers activate on Trigger Collision, and enter Phase 1
+* Laser beam duration is 3 seconds, and pauses for 2 seconds, then shoots again. _(needs balancing)_
+* Phase 2 starts at the same time as Wave 2, same for Phase 3 with Wave 3.
+
+**Laser Phases:**
+* Phase 1: A random permutation of ABCD is computed and then they are activated in that order, one at a time every 4s. Once the cycle is completed, a new permutation is computed and performed, and so on.
+* Phase 2: Same as before, each laser lasting 4s, but one laser activation every 2 seconds. That way from the second activation onwards, there's always 2 lasers activated.
+* Phase 3: Five pairs - AB, AC, CD, BD, BC. One random pair is activated during 2 seconds, then 1 second pause, and then another random pair is activated for 2 seconds. The same pair can be repeated consecutively.
+
 
 ***
 
@@ -67,14 +85,14 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 
 
 
-[Diagram](https://docs.google.com/presentation/d/1MEmgJrXYazNmTEdSZZaPIdhTU02CA7NnWhUUy71W7Yg/edit?usp=sharing)
+
 
 ### 1.1 - Leisure Area
 
 ![](https://cdn.discordapp.com/attachments/834110438043418674/834175835446837279/unknown.png)
 
 #### 1.1.1 - Introduction cutscene
-Fang jumps up to the balcony and takes cover against a wall. The camera pans to Duke, who is walking out of the Milibot Offices. During this animation, Rosamonde will explain your contract and your objective: kill Duke and retrieve the Tesseract.
+Fang jumps up to the balcony and takes cover against a wall. The camera pans to Duke, who is walking out of the Milibot Offices. During this animation, Rosamonde will explain your contract and your objective: kill Duke.
 
 The camera returns to Fang and the player gains control of the character.
 
