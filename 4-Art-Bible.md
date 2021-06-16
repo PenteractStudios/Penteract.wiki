@@ -20,10 +20,3 @@ Concept art
 <img src="https://media.discordapp.net/attachments/801170570255007785/826876579418210364/unknown.png?width=1070&height=588" height="250" />
 
 Concept art
-
-# UI / UX
-
-![](https://media.discordapp.net/attachments/834110438043418674/834110475418992670/Intro.png)
-![](https://media.discordapp.net/attachments/801170570255007785/836641756098461746/unknown.png?width=1070&height=676)
-
-Dialogue window
