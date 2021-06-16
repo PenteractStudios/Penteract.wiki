@@ -156,7 +156,7 @@ _End of cutscene. Game is activated._
 _Enemies start spawning and Duke exits the scene walking._
 
 ## 2. CHARACTER SWITCH TUTORIAL
-This dialogue appears right after clearing the first encounter.
+This dialogue appears right after crossing the door out of the first encounter.
 
 **Fang**:  
 > Oni, you perform better in closed spaces.
@@ -167,8 +167,6 @@ _Onimaru skills and switch button will appear at this same moment in the HUD._
 
 _Switch button should be highlighted until it is pressed._  
 _The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly._  
-
-_The exit door is opened after closing the tutorial._
 
 **Onimaru**:  
 > OK Fang.
