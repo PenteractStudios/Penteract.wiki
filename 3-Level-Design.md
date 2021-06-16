@@ -43,7 +43,10 @@ Find the dialogues text and explanations here: [World Bible Page](https://github
 * Wave 3 starts when 4 enemies OR 2 ranged enemies are left from wave 2
 
 **Lasers:**
-* Lasers activate on Trigger Collision
+* Lasers activate on Trigger Collision, and shoot a laser beam on animation finished.
+* Laser beam duration is 3 seconds, and pauses for 2 seconds, then shoots again. _(needs balancing)_
+* Lasers are activated in this order D->C->B->A, with a 0.5 seconds offset between each. _(time needs balancing)_
+* Beams and pauses have the same time offset, making the lasers act like a wave, kind of pulling the player backwards.
 
 
 ## Level 1 - SECURITY
