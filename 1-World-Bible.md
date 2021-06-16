@@ -58,6 +58,8 @@ The CEO of Synthetica -- a “Body and mind” corporation that produces life an
 
 # DIALOGUES
 ## 1. INTRO CUTSCENE
+_Fang jumps up to the balcony and takes cover against a wall. The camera pans to Duke, who is walking out of the Milibot Offices. During this animation, Rosamonde will explain your contract and your objective: kill Duke._
+
 `SKIP BUTTON >>`
 
 **Rosamonde**:  
