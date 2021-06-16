@@ -1,10 +1,14 @@
-# Dialogues
+# DIALOGUES, CUTSCENES and TUTORIALS
 ![](https://media.discordapp.net/attachments/834110438043418674/854770135381442570/Captura.PNG?width=860&height=400)
 
 ***
 
-# Encounters
-## Level 1 - Bridge
+# ENCOUNTERS
+## Level 1 - PLAZA
+## Level 1 - CAFETERIA
+## Level 1 - TRANSPORT
+## Level 1 - SECURITY BRIDGE
+## Level 1 - SECURITY
 
 ***
 
