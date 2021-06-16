@@ -158,8 +158,8 @@ _Enemies start spawning and Duke exits the scene walking._
 This dialogue appears right after clearing the first encounter.
 
 **Fang**:  
-> That was more than I was expecting.
-> Oni! Take the lead here!
+> Oni, you perform better in closed spaces.
+> Take the lead here!
 
 `Tutorial 2 shows up.`  
 _Onimaru skills and switch button will appear at this same moment in the HUD._  
@@ -170,7 +170,8 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 _The exit door is opened after closing the tutorial._
 
 **Onimaru**:  
-> Ready for action.
+> OK Fang.
+> Watch how it is done.
 
 ## 3. FIND POWERUP 1
 `Tutorial Upgrades 1/3 shows up.`
