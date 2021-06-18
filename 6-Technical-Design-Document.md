@@ -32,14 +32,16 @@ Enemies will need a new state: **Stunned**. In this state, they become static fo
 **3. Fang - Ultimate _(WORK IN PROGRESS)_**  
 Particles with spherical emmitter, with shot effects in every direction.
 Full body animation.  
-Cooldown: 15 seconds _(needs testing)_  
+Cooldown: 60 seconds _(needs testing)_  
 Skill Active Time: 2 seconds _(needs testing)_  
+Movement: Fang is able to move at a slower speed while using this ultimate. But she doesn't follow mouse movement.
 
 Another Kinematic Sphere Collider will be needed for this ability. Maybe it is possible to reuse the same Collider as in EMP Field.  
 It will also work similarly: will start at radius 0, expand while the skill is activated, remain there for the active time, and return to 0 when finishes.  
 Enemy Bullets will also be destroyed when colliding with it. _(Design Team is considering this)_  
-Enemies inside it will take big amout of damage over time spans of 0.5 seconds.  
-For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Onimaru's Ultimate).  
+Enemies inside it will take big amout of damage over time spans of 2 seconds.  
+For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Onimaru's Ultimate). 
+Theres a delay between every tic of damage to every enemy. This is so they aren't all hurt or die at once. 
 
 **4. Onimaru - Shield**  
 _TO DEFINE: Particle Effects_  
