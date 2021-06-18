@@ -57,7 +57,8 @@ The CEO of Synthetica -- a “Body and mind” corporation that produces life an
 ***
 
 # DIALOGUES
-## 1. INTRO CUTSCENE
+## CUTSCENES
+### 1. Intro Cutscene
 _Fang jumps up to the balcony and takes cover against a wall. The camera pans to Duke, who is walking out of the Milibot Offices. During this animation, Rosamonde will explain your contract and your objective: kill Duke._
 
 `SKIP BUTTON >>`
@@ -155,7 +156,12 @@ _Security is activated (animation, or another kind of scenical feedback)_
 _End of cutscene. Game is activated._  
 _Enemies start spawning and Duke exits the scene walking._
 
-## 2. CHARACTER SWITCH TUTORIAL
+### 2. Duke Fleeing
+
+### 3. Entering the Factory
+
+## TUTORIALS
+### 1. Character Switch
 This dialogue appears right after crossing the door out of the first encounter.
 
 **Fang**:  
@@ -172,7 +178,8 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > OK Fang.  
 > Watch how it is done.
 
-## 3. FIND POWERUP 1
+## POWER UPS
+### 1. FIND POWERUP 1
 `Tutorial Upgrades 1/3 shows up.`
 
 **Onimaru**:  
@@ -182,7 +189,7 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > It looks like Milibot has been researching in some new technologies...  
 > I might be able to seize its power for ourselves if we find a couple more.
 
-## 4. FIND POWERUP 2
+### 2. FIND POWERUP 2
 `Tutorial Upgrades 2/3 shows up.`
 
 **Onimaru**:  
@@ -193,7 +200,7 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > Are you suggesting that someone has placed them here on purpose?  
 > For us?
 
-## 5. FIND POWERUP 3
+### 3. FIND POWERUP 3
 `Tutorial Upgrades 3/3 shows up.`
 
 **Fang**:  
