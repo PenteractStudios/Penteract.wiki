@@ -103,7 +103,7 @@ _TO DEFINE_
 ***
 
 ## DIALOGUES
-_(Find the dialogues text in "World Bible" page)_  
+_(Find the dialogues text in [https://github.com/PenteractStudios/Penteract/wiki/1-World-Bible](World Bible) page)_  
 Each dialogue popup is represented by the name and portrait of the talking character and its lines inside a textbox.  
 If the same character says multiple lines, these might be divided in separated textboxes.  
 The following example would be printed in 2 textboxes, one after the other, in the same dialogue popup.
