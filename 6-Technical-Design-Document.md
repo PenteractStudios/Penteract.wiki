@@ -98,3 +98,38 @@ _TO DEFINE:_ Another albedo overlay color will be added when the enemy is at thi
 _TO DEFINE: Particle Effects_  
 The laser beam will have a collider that will deal damage over time, similar to Fang's Ultimate.  
 **2. Fire Floor**  
+_TO DEFINE_
+
+***
+
+## DIALOGUES
+_(Find the dialogues text in "World Bible" page)_  
+Each dialogue popup is represented by the name and portrait of the talking character and its lines inside a textbox.  
+If the same character says multiple lines, these might be divided in separated textboxes.  
+The following example would be printed in 2 textboxes, one after the other, in the same dialogue popup.
+
+**Fang**:  
+> Hello!
+
+**Fang**:  
+> How are you?
+
+### 1. Intro Cutscene
+The intro cutscene will be played from a video stream, so the dialogues here will not have to be scipted in the engine.  
+This video will be generated using Maya rendering.  
+During the cutscene, there must appear an in-game SKIP button, that leads to the moment indicated in "World Bible" page.  
+At this moment the game starts and the 1st tutorial (Fang Skillset) appears.  
+
+### 2. Tutorials
+The tutorials appear at the upper center of the screen.  
+After a tutorial appears in the screen, the game time should be stopped, so the player or enemies cannot move or shoot, and the animations are paused, etc. (The time stops after the sliding animation of the tutorial window.)  
+The game time reactivates at the moment the player inputs the key to close the tutorial (spacebar). (The time reactivates before closing the window, to be able to perform the close button and sliding animations.)  
+
+### 3. Dialogues
+The dialogue windows will mostly appear during cutscenes.  
+Even so, some short dialogues will appear during some parts of the game (when finding an Upgrade or after some combats).  
+These dialogue windows will not block the game time, as they appear in "resting phases" of the gameplay.  
+The player should be able to advance though them and close them using the spacebar, while playing normally.
+
+### 4. Upgrades
+The Upgrades windows appear in the same place as the Tutorials, but behave like Dialogues (they do not stop time).
