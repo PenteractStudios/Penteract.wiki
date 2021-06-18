@@ -132,4 +132,5 @@ These dialogue windows will not block the game time, as they appear in "resting 
 The player should be able to advance though them and close them using the spacebar, while playing normally.
 
 ### 4. Upgrades
-The Upgrades windows appear in the same place as the Tutorials, but behave like Dialogues (they do not stop time).
+The Tutorial Upgrades windows appear in the same place as the Tutorials, but behave like Dialogues (they do not stop time).  
+The Upgrade Dialogues should appear always in the same order, independently of what item is picked up before.
