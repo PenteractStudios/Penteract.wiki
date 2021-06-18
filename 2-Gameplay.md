@@ -69,7 +69,7 @@ This upgrade is recieved at the moment the last Cell is found.
 ### Level 1
 
 * [Editable chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
-* ![Game Flow Cart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
+![Game Flow Chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
 
 ***
 
