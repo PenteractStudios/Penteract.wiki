@@ -179,17 +179,34 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > Hey Fang, look at this.
 
 **Fang**:  
-> It looks like Milibot has been researching in some new technologies...
+> It looks like Milibot has been researching in some new technologies...  
 > I might be able to seize its power for ourselves if we find a couple more.
 
 ## 4. FIND POWERUP 2
 `Tutorial Upgrades 2/3 shows up.`
 
+**Onimaru**:  
+> This is strange.  
+> Why are these items here, scattered around?
 
+**Fang**:  
+> Are you suggesting that someone has placed them here on purpose?  
+> For us?
 
 ## 5. FIND POWERUP 3
 `Tutorial Upgrades 3/3 shows up.`
 
+**Fang**:  
+> I think I got it...  
+> You can power up it this way, then connect it here, and that there...
+
+**Fang**:  
+> Plug it in our core and...  
+> WHOAH! Oni, try this!
+
+**Onimaru**:  
+> I am not sure about this Fang...  
+> But I trust you.
 
 
 ## 9. TUTORIALS and POWERUPS
