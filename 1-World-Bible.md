@@ -157,6 +157,11 @@ _End of cutscene. Game is activated._
 _Enemies start spawning and Duke exits the scene walking._
 
 ### 2. Duke Fleeing
+_On arriving to the Security Bridge, the camera pans, showing Duke walking through Security, and entering Milibot Factory._  
+_After entering it, all the lasers in Security and Security bridge are activated._  
+
+**Onimaru**:  
+**Fang**:  
 
 ### 3. Entering the Factory
 
@@ -179,7 +184,7 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > Watch how it is done.
 
 ## POWER UPS
-### 1. FIND POWERUP 1
+### 1. FIND POWERUP 1.1
 `Tutorial Upgrades 1/3 shows up.`
 
 **Onimaru**:  
@@ -189,7 +194,7 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > It looks like Milibot has been researching in some new technologies...  
 > I might be able to seize its power for ourselves if we find a couple more.
 
-### 2. FIND POWERUP 2
+### 2. FIND POWERUP 1.2
 `Tutorial Upgrades 2/3 shows up.`
 
 **Onimaru**:  
@@ -200,7 +205,7 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > Are you suggesting that someone has placed them here on purpose?  
 > For us?
 
-### 3. FIND POWERUP 3
+### 3. FIND POWERUP 1.3
 `Tutorial Upgrades 3/3 shows up.`
 
 **Fang**:  
@@ -214,6 +219,18 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 **Onimaru**:  
 > I am not sure about this Fang...  
 > But I trust you.
+
+### 1. FIND POWERUP 2.1
+**Fang**:  
+> I've been wondering...  
+> Why do we never fight together?
+
+**Onimaru**:  
+> We are not programmed this way.
+
+### 1. FIND POWERUP 2.2
+
+### 1. FIND POWERUP 2.3
 
 
 ## 9. TUTORIALS and POWERUPS
