@@ -40,10 +40,10 @@
 2.2. **Ranged Attack**: (Only ranged Grunts).  
 
 ### Special
-> 1. **Movement**: Same as onimaru.
-> 2. **Ranged Attack**: Beam of energy (like lasers).
-> 3. **Melee Attack**: A strong dashing melee attack. Dash+sword.
-> AI: The Special will shoot while he is at distance form the player. Between each shot, he will move closer to the player and shoot again. If he gets close enough to the player, or the player approaches him, he will start spamming the melee attack. The distance to switch to this behavior is the distance that he can move with the dashing part of the attack. If the player manages to move away from it, it will start shooting again.
+1. **Movement**: Same as onimaru.
+2. **Ranged Attack**: Beam of energy (like lasers).
+3. **Melee Attack**: A strong dashing melee attack. Dash+sword.
+AI: The Special will shoot while he is at distance form the player. Between each shot, he will move closer to the player and shoot again. If he gets close enough to the player, or the player approaches him, he will start spamming the melee attack. The distance to switch to this behavior is the distance that he can move with the dashing part of the attack. If the player manages to move away from it, it will start shooting again.
 
 ## ITEMS & POWERUPS
 Three collectibles can be found hidden throughout each Level. They are called "Upgrade Cells".
