@@ -71,9 +71,8 @@ A 30º cone AoE originating at Onimaru's left arm that pushes back enemies. _(An
 Any enemy caught in the cone is pushed back. PushBackDirection = (enemyOrigin - coneOrigin). PushBackDistance = constant _(needs balancing)_.  
 Does a bit of damage (30-50% of shot damage). _(Design Team is considering including this or not)._  
 
-**6. Onimaru - Ultimate _(WORK IN PROGRESS)_**  
-_TO DEFINE COMPLETLY._  
-Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an increased amount of bullets that are faster and deal  
+**6. Onimaru - Ultimate
+Machinegun Overcharge. Oni's rotation is blocked and movement speed is slowed, he overcharges his machinegun and shoots an increased amount of bullets that are faster and deal more damage.
 
 ***
 
