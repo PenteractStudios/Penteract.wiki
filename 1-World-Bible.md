@@ -179,12 +179,18 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > Hey Fang, look at this.
 
 **Fang**:  
-> It seems some strange kind of energy container…  
-> This might become useful if we find some more.
+> It looks like Milibot has been researching in some new technologies...
+> I might be able to seize its power for ourselves if we find a couple more.
 
 ## 4. FIND POWERUP 2
+`Tutorial Upgrades 2/3 shows up.`
+
+
 
 ## 5. FIND POWERUP 3
+`Tutorial Upgrades 3/3 shows up.`
+
+
 
 ## 9. TUTORIALS and POWERUPS
 ![](https://media.discordapp.net/attachments/772174897362894889/849530880166723614/Layout_text_Tuto__Powerup.png?width=1218&height=676)
