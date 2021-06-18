@@ -5,6 +5,19 @@
 
 ***
 
+# PROGRESSION & CHALLENGE
+
+## GAMEPLAY FLOW
+[Editable chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
+### Level 1
+![Game Flow Chart 1](https://cdn.discordapp.com/attachments/834110438043418674/855407108874567680/Captura.PNG)
+### Level 2
+![Game Flow Chart 2](https://cdn.discordapp.com/attachments/834110438043418674/855407288650170388/Captura.PNG)
+### Boss Level
+![Game Flow Chart Boss](https://cdn.discordapp.com/attachments/834110438043418674/855407472666476624/Captura.PNG)
+
+***
+
 # GAME MECHANICS
 ## PLAYER CHARACTER SKILLS
 
@@ -61,15 +74,6 @@ This upgrade is recieved at the moment the last Cell is found.
 ## ENVIRONMENTAL TRAPS
 ### Lasers
 ### Fire Floor
-***
-
-# PROGRESSION & CHALLENGE
-
-## GAMEPLAY FLOW
-### Level 1
-
-* [Editable chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
-![Game Flow Chart](https://drive.google.com/file/d/1gsWabxn1_4NsEEiSOk9IOjlDvGd0kneV/view?usp=sharing)
 
 ***
 
