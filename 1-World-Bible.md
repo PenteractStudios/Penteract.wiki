@@ -159,7 +159,7 @@ _Enemies start spawning and Duke exits the scene walking._
 This dialogue appears right after crossing the door out of the first encounter.
 
 **Fang**:  
-> Oni, you perform better in closed spaces.
+> Oni, you perform better in closed spaces.  
 > Take the lead here!
 
 `Tutorial 2 shows up.`  
@@ -169,7 +169,7 @@ _Switch button should be highlighted until it is pressed._
 _The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly._  
 
 **Onimaru**:  
-> OK Fang.
+> OK Fang.  
 > Watch how it is done.
 
 ## 3. FIND POWERUP 1
