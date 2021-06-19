@@ -158,10 +158,23 @@ _Enemies start spawning and Duke exits the scene walking._
 
 ### 2. Duke Fleeing
 _On arriving to the Security Bridge, the camera pans, showing Duke walking through Security, and entering Milibot Factory._  
-_After entering it, all the lasers in Security and Security bridge are activated._  
+
+**Fang**:  
+> There he is!  
+> Let's go! We almost have him!  
 
 **Onimaru**:  
+> Be wary, Fang.
+> We do not know what traps we might be facing behind that door.
+
+_After Duke enters Milibot Factory and closing the previous dialoge, all the lasers in Security and Security bridge are activated while the camera returns back to the player._  
+
+**Onimaru**:  
+> Remember, dont try and risk closing up to those lasers. 
+> Last time you did I spent a week putting you back together.
+
 **Fang**:  
+> Yeah, yeah...
 
 ### 3. Entering the Factory
 
@@ -197,14 +210,6 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 ### 2. FIND POWERUP 1.2
 `Tutorial Upgrades 2/3 shows up.`
 
-**Onimaru**:  
-> This is strange.  
-> Why are these items here, scattered around?
-
-**Fang**:  
-> Are you suggesting that someone has placed them here on purpose?  
-> For us?
-
 ### 3. FIND POWERUP 1.3
 `Tutorial Upgrades 3/3 shows up.`
 
@@ -221,17 +226,28 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > But I trust you.
 
 ### 1. FIND POWERUP 2.1
+`Tutorial Upgrades 1/3 shows up.`
+
+**Onimaru**:  
+> This is strange.  
+> Why are these items here, scattered around?
+
+**Fang**:  
+> Are you suggesting that someone has placed them here on purpose?  
+> For us?
+
+### 1. FIND POWERUP 2.2
+`Tutorial Upgrades 2/3 shows up.`
+
+### 1. FIND POWERUP 2.3
+`Tutorial Upgrades 3/3 shows up.`
+
 **Fang**:  
 > I've been wondering...  
 > Why do we never fight together?
 
 **Onimaru**:  
 > We are not programmed this way.
-
-### 1. FIND POWERUP 2.2
-
-### 1. FIND POWERUP 2.3
-
 
 ## 9. TUTORIALS and POWERUPS
 ![](https://media.discordapp.net/attachments/772174897362894889/849530880166723614/Layout_text_Tuto__Powerup.png?width=1218&height=676)
