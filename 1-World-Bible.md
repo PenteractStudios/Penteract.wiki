@@ -163,20 +163,22 @@ _On arriving to the Security Bridge, the camera pans, showing Duke walking throu
 > There he is!  
 > Let's go! We almost have him!  
 
-**Onimaru**:  
-> Be wary, Fang.
-> We do not know what traps we might be facing behind that door.
-
 _After Duke enters Milibot Factory and closing the previous dialoge, all the lasers in Security and Security bridge are activated while the camera returns back to the player._  
 
 **Onimaru**:  
-> Remember, dont try and risk closing up to those lasers. 
+> Remember, dont try and risk closing up to those lasers.  
 > Last time you did I spent a week putting you back together.
 
 **Fang**:  
 > Yeah, yeah...
 
 ### 3. Entering the Factory
+**Onimaru**:  
+> Be wary, Fang.  
+> We do not know what traps we might be facing behind that door.
+
+**Fang**:  
+> 
 
 ## TUTORIALS
 ### 1. Character Switch
