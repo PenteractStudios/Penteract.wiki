@@ -76,7 +76,7 @@ A 30º cone AoE originating at Onimaru's left arm that pushes back enemies. _(An
 Any enemy caught in the cone is pushed back. PushBackDirection = (enemyOrigin - coneOrigin). PushBackDistance = constant _(needs balancing)_.  
 Does a bit of damage (30-50% of shot damage). _(Design Team is considering including this or not)._  
 
-**6. Onimaru - Ultimate**
+**6. Onimaru - Ultimate**  
 Particles: A big blasting bullet (Ref: LOL Lucian ulti)  
 Secondary animation: Arms blast-shooting.  
 Cooldown: Will be recharged by killing enemies with Onimaru. Amount: 20. (This will be the same for Fang's Ultimate) _(Needs balancing)_  
