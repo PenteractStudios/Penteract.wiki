@@ -48,8 +48,11 @@ The targeted enemy will recieve huge amount of damage, and the shot particle wil
 **4. Onimaru - Shield**  
 _TO DEFINE: Particle Effects_  
 Secondary animations: Shield, Shield+Shoot.  
-Cooldown: 7 seconds _(needs testing)_  
-Skill Active Time: 5 seconds _(needs testing)_  
+Cooldown: 3 seconds for each charge _(needs testing)_  
+Skill Active Time: Infinite. It will have 7 charges. _(needs testing)_  
+Each bullet or hit to the shield will drop 1 charge. When left to 0 charges, the shield will drop.  
+The player can deactivate the shield at any moment by pressing the skill Key again.  
+The cooldown will be reduced for each remaining charge left.  
 
 An energy shield mesh apears in front of Onimaru, originating at its left arm.  
 A GameObject child of Onimaru that contains the mesh, collider, and particle effects.  
@@ -60,7 +63,7 @@ _TO DEFINE: Shield mesh shape_
 _TO DEFINE: Collider shape_  
 Melee enemies can walk through the shield (if the shield mesh is big enough to pretrude the Onmiaru Agent space).  
 Any attack (melee or range) impacting the shield does 0 damage to the player.  
-Bullets will be destroyed, melee attack colliders will be disabled too.
+Bullets will be destroyed, melee attack colliders will be disabled too.  
 
 **5. Onimaru - Energy Blast**  
 _TO DEFINE: Particle Effects_  
