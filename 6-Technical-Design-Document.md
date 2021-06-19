@@ -36,7 +36,7 @@ Full body animation.
 Cooldown: Will be recharged by killing enemies with Fang. Amount: 20. (This will be the same for Onmiaru's Ultimate) _(Needs balancing)_  
 Skill Active Time: 5 seconds _(needs testing)_  
 Movement: Speed Reduced. Rotation disabled. (These will be the same for Onmiaru's Ultimate)  
-For the duration of the skill, other skills are deactivated EXCEPT DASH, including Switch and shooting. (This will be the similar for Onimaru's Ultimate).  
+For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Onimaru's Ultimate).  
 
 Another Kinematic Sphere Collider will be needed for this ability. Maybe it is possible to reuse the same Collider as in EMP Field.  
 It will also work similarly: will start at radius 0, expand while the skill is activated, remain there for the active time, and return to 0 when finishes.  
@@ -82,7 +82,7 @@ Secondary animation: Arms blast-shooting.
 Cooldown: Will be recharged by killing enemies with Onimaru. Amount: 20. (This will be the same for Fang's Ultimate) _(Needs balancing)_  
 Skill Active Time: 5 seconds _(needs testing)_  
 Movement: Speed Reduced. Rotation disabled. (These will be the same for Fang's Ultimate)  
-For the duration of the skill, other skills are deactivated EXCEPT ENERGY BLAST, including Switch and shooting. (This will be the similar for Fang's Ultimate). 
+For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Fang's Ultimate). 
 
 A bigger type of bullet will be shot from onimaru's machinegun.
 The bullets will have no scattering, all going in the same direction, but will start at a random position inside a circle, at the origin of the machinegun.
