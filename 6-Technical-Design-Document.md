@@ -29,19 +29,21 @@ The collider must interact with enemies and enemy bullets, so a new Collision La
 Enemies will become stunned, and bullets will be destroyed.  
 Enemies will need a new state: **Stunned**. In this state, they become static for some seconds. More details on this in next chapter.  
 
-**3. Fang - Ultimate _(WORK IN PROGRESS)_**  
-Particles with spherical emmitter, with shot effects in every direction.
+**3. Fang - Ultimate**  
+Particles with spherical emmitter, with shot effects in every direction.  
+Another particle that shows a more visible shot to a specific enemy in the area. (The targeted enemy, see below).  
 Full body animation.  
-Cooldown: 60 seconds _(needs testing)_  
-Skill Active Time: 2 seconds _(needs testing)_  
-Movement: Fang is able to move at a slower speed while using this ultimate. But she doesn't follow mouse movement.
+Cooldown: Will be recharged by killing enemies with Fang. Amount: 20. (This will be the same for Onmiaru's Ultimate) _(Needs balancing)_  
+Skill Active Time: 5 seconds _(needs testing)_  
+Movement: Speed Reduced. Rotation disabled. (These will be the same for Onmiaru's Ultimate)  
+For the duration of the skill, other skills are deactivated EXCEPT DASH, including Switch and shooting. (This will be the similar for Onimaru's Ultimate).  
 
 Another Kinematic Sphere Collider will be needed for this ability. Maybe it is possible to reuse the same Collider as in EMP Field.  
 It will also work similarly: will start at radius 0, expand while the skill is activated, remain there for the active time, and return to 0 when finishes.  
-Enemy Bullets will also be destroyed when colliding with it. _(Design Team is considering this)_  
-Enemies inside it will take big amout of damage over time spans of 2 seconds.  
-For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Onimaru's Ultimate). 
-Theres a delay between every tic of damage to every enemy. This is so they aren't all hurt or die at once. 
+Enemy Bullets will be destroyed when colliding with it. _(Design Team is considering this)_  
+A tick will be generated every 0.2 seconds. _(time needs testing)_  
+At each tick, one random enemy inside the skill area of effect (inside the collider) will be targeted.  
+The targeted enemy will recieve huge amount of damage, and the shot particle will be instantiated. The direction of this particle is from Fang to the targeted enemy.  
 
 **4. Onimaru - Shield**  
 _TO DEFINE: Particle Effects_  
@@ -71,8 +73,19 @@ A 30º cone AoE originating at Onimaru's left arm that pushes back enemies. _(An
 Any enemy caught in the cone is pushed back. PushBackDirection = (enemyOrigin - coneOrigin). PushBackDistance = constant _(needs balancing)_.  
 Does a bit of damage (30-50% of shot damage). _(Design Team is considering including this or not)._  
 
-**6. Onimaru - Ultimate
-Machinegun Overcharge. Oni's rotation is blocked and movement speed is slowed, he overcharges his machinegun and shoots an increased amount of bullets that are faster and deal more damage.
+**6. Onimaru - Ultimate**
+Particles: A big blasting bullet (Ref: LOL Lucian ulti)  
+Secondary animation: Arms blast-shooting.  
+Cooldown: Will be recharged by killing enemies with Onimaru. Amount: 20. (This will be the same for Fang's Ultimate) _(Needs balancing)_  
+Skill Active Time: 5 seconds _(needs testing)_  
+Movement: Speed Reduced. Rotation disabled. (These will be the same for Fang's Ultimate)  
+For the duration of the skill, other skills are deactivated EXCEPT ENERGY BLAST, including Switch and shooting. (This will be the similar for Fang's Ultimate). 
+
+A bigger type of bullet will be shot from onimaru's machinegun.
+The bullets will have no scattering, all going in the same direction, but will start at a random position inside a circle, at the origin of the machinegun.
+Except from that, the bullets will behave as usual.
+Bullets will be faster and shot at a higher rate than basic shooting, also will deal more damage.
+
 
 ***
 
