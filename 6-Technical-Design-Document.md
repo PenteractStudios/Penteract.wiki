@@ -85,7 +85,7 @@ Movement: Speed Reduced. Rotation disabled. (These will be the same for Fang's U
 For the duration of the skill, other skills are deactivated, including Switch and shooting. (This will be the same for Fang's Ultimate). 
 
 A bigger type of bullet will be shot from onimaru's machinegun.
-The bullets will have no scattering, all going in the same direction, but will start at a random position inside a circle, at the origin of the machinegun.
+The bullets will have no scattering, all going in the same direction, at the origin of the machinegun.
 Except from that, the bullets will behave as usual.
 Bullets will be faster and shot at a higher rate than basic shooting, also will deal more damage.
 
