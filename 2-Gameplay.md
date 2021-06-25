@@ -32,10 +32,14 @@ See [TDD](https://github.com/PenteractStudios/Penteract/wiki/6-Technical-Design-
 
 ### 0-Nimaru
 1. **Movement**: Slow speed.
-2. **Shoot**
-3. **Shield**
-4. **Energy Blast**
-5. **Ultimate**
+2. **Shoot**  
+![Onimaru Shoot](https://cdn.discordapp.com/attachments/834110438043418674/858045699904241684/Shooting.gif)
+3. **Shield**  
+![Onimaru Shield](https://cdn.discordapp.com/attachments/834110438043418674/858045711723266058/Shield.gif)
+4. **Energy Blast**  
+![Onimaru Blast](https://cdn.discordapp.com/attachments/834110438043418674/858045708039618560/Blast.gif)
+5. **Ultimate**  
+![Onimaru Ultimate](https://cdn.discordapp.com/attachments/834110438043418674/858045706388111410/Special.gif)
 
 ### Player Controls
 **Movement**: WASD / Left Joystick  
