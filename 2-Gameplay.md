@@ -20,22 +20,22 @@
 
 # GAME MECHANICS
 ## PLAYER CHARACTER SKILLS
-
+See [TDD](https://github.com/PenteractStudios/Penteract/wiki/6-Technical-Design-Document) for specific details on implementation.
 1. **Character Switch**: Change from Fang to Onimaru and viceversa.
 
 ### Fang 
 1. **Movement**: Fast speed.
-2. **Shoot**: Dual handguns. High damage / Low Firerate / Click to fire.
-3. **Dash**: Moves forward fast. Long Distance / Low Cooldown / Dashing through enemies damages them.
-4. **EMP Field**: Electric explosion in an area. Stun / Long Cooldown.
-5. **Ultimate**: 360º shooting. Fang becomes stationary, does 2 twists and shoots in every direction.
+2. **Shoot**
+3. **Dash**
+4. **EMP Field**
+5. **Ultimate**
 
 ### 0-Nimaru
 1. **Movement**: Slow speed.
-2. **Shoot**: Machinegun. Low Damage / High Firerate / Hold to fire.
-3. **Shield**: Semicircle shield (90º): Medium duration / Move slower / Return damage blocked in a cone (90º) / Medium cooldown.
-4. **Energy Blast**: Forward energy blast that push enemies backwards. Cone / Long / Low damage / Long cooldown.
-5. **Ultimate**: Machinegun Overcharge. Oni becomes stationary (slower rotation), shoots an increased amount of bullets that are faster and deal more damage.
+2. **Shoot**
+3. **Shield**
+4. **Energy Blast**
+5. **Ultimate**
 
 ### Player Controls
 **Movement**: WASD / Left Joystick  
