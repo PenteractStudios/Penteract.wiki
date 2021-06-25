@@ -59,8 +59,8 @@ A GameObject child of Onimaru that contains the mesh, collider, and particle eff
 The default state of the Shield GameObject is "deactivated", and scaled to 0.  
 On skill activation, the Shield object is activated and grows to proper size.  
 The Material of the mesh should have lighting reactions disabled. _(<-Nil)_  
-The shield is an hexagonal shape with a small curvature inwards.
-The collision can be aproximated using a box collider, since the bullets and attacks will always come from a similar height.
+The shield is an hexagonal shape with a small curvature inwards.  
+The collision can be aproximated using a box collider, since the bullets and attacks will always come from a similar height.  
 Melee enemies can walk through the shield (if the shield mesh is big enough to pretrude the Onmiaru Agent space).  
 Any attack (melee or range) impacting the shield does 0 damage to the player.  
 Bullets will be destroyed, melee attack colliders will be disabled too.  
