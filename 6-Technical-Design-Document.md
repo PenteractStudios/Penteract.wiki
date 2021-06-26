@@ -51,8 +51,8 @@ Secondary animations: Shield, Shield+Shoot.
 Cooldown: 3 seconds for each charge _(needs testing)_  
 Skill Active Time: Infinite. It will have 7 charges. _(needs testing)_  
 Each bullet or hit to the shield will drop 1 charge. When left to 0 charges, the shield will drop.  
-The player can deactivate the shield at any moment by pressing the skill Key again.  
 The cooldown will be reduced for each remaining charge left.  
+The player has to hold the skill button to mantain the shield active. When releasing the button, the shield deactivates and recovers its cooldown.
 
 An energy shield mesh apears in front of Onimaru, originating at its left arm.  
 A GameObject child of Onimaru that contains the mesh, collider, and particle effects.  
