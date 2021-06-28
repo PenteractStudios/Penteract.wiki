@@ -42,12 +42,15 @@ See [TDD](https://github.com/PenteractStudios/Penteract/wiki/6-Technical-Design-
 ![Onimaru Ultimate](https://cdn.discordapp.com/attachments/834110438043418674/858045706388111410/Special.gif)
 
 ### Player Controls
-**Movement**: WASD / Left Joystick  
-**Aim**: Mouse / Right Joystick  
-**Shoot**: LMB  
-**Dash/Shield**: RMB  
-**EMP/Blast**: Q  
-**ULTIMATE**: E  
+| Skill | KeyBoard | PS Controller | XBox Controller |
+| :---: | :---: | :---: | :---: |
+| SWAP CHARACTERS | Spacebar | Triangle | Y |
+| MOVEMENT | WASD | Left Joystick | Left Joystick |
+| AIM | Mouse | Right Joystick | Right Joystick |
+| SHOOT | LMB | R2 | RT |
+| DASH/SHIELD | RMB | L2 | LT |
+| EMP/BLAST | Q | L1 | LB |
+| ULTIMATE | E | R1 | RB |
 
 ## ENEMY SKILLS
 
