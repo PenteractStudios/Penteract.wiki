@@ -19,6 +19,7 @@ Full body animation.
 Full body enemy animation: Stunned.  
 Cooldown: 7 seconds _(needs testing)_  
 Skill Active Time: Instantaneous
+Movement: Speed Reduced. Rotation disabled.
 
 The field is represented using particles: A hemispherical electic field that grows from Fang's center to a certain radius.  
 The interaction is performed using a Kinematic Sphere Collider, part of the Player (or Fang) GameObject, or a child of it.  
