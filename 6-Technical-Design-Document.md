@@ -111,10 +111,17 @@ _TO DEFINE:_ Another albedo overlay color will be added when the enemy is at thi
 ***
 
 ## Environment Traps
-**1. Lasers**  
-_TO DEFINE: Particle Effects_  
-The laser beam will have a collider that will deal damage over time, similar to Fang's Ultimate.  
-**2. Fire Floor**  
+**1. Laser Turrets**   
+The laser beam will have a collider that will deal damage when standing in it.
+The turrets will be folded until the player triggers an event, that turns them on.
+The turrets unfold and fire a laser between them. After X seconds, they turn off and fold back down.
+The turrets will turn on and off every Y seconds, with a random modifier of +-Z seconds.
+
+**2. Laser Pilons** 
+Similar to the laser turrets, but they can fire lasers between any of the four pylons.
+It also plays no animation when turning on or off.
+
+**3. Fire Floor**  
 _TO DEFINE_
 
 ***
