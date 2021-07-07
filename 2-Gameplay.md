@@ -49,8 +49,8 @@ See [TDD](https://github.com/PenteractStudios/Penteract/wiki/6-Technical-Design-
 | AIM | Mouse | Right Joystick | Right Joystick |
 | SHOOT | LMB | R2 | RT |
 | DASH/SHIELD | RMB | L2 | LT |
-| EMP/BLAST | Q | L1 | LB |
-| ULTIMATE | E | R1 | RB |
+| EMP/BLAST | E | L1 | LB |
+| ULTIMATE | Q | R1 | RB |
 | SKIP DIALOGUES | F | X | X |
 
 ## ENEMY SKILLS
