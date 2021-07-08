@@ -51,7 +51,7 @@ See [TDD](https://github.com/PenteractStudios/Penteract/wiki/6-Technical-Design-
 | DASH/SHIELD | RMB | L2 | LT |
 | EMP/BLAST | E | L1 | LB |
 | ULTIMATE | Q | R1 | RB |
-| SKIP DIALOGUES | F | X | X |
+| SKIP DIALOGUES | F | X | A |
 
 ## ENEMY SKILLS
 
