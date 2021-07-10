@@ -200,7 +200,9 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 
 ## POWER UPS
 ### 1. FIND POWERUP 1.1
-`Tutorial Upgrades 1/3 shows up.`
+`Tutorial Upgrades 1/3 shows up.`  
+> 1/3 Upgrade Cores Found  
+> Find two more to enhance your abilities  
 
 **Onimaru**:  
 > Hey Fang, look at this.
@@ -210,10 +212,14 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > I might be able to seize its power for ourselves if we find a couple more.
 
 ### 2. FIND POWERUP 1.2
-`Tutorial Upgrades 2/3 shows up.`
+`Tutorial Upgrades 2/3 shows up.`  
+> 2/3 Upgrade Cores Found  
+> Find one more to enhance your abilities  
 
 ### 3. FIND POWERUP 1.3
-`Tutorial Upgrades 3/3 shows up.`
+`Tutorial Upgrades 3/3 shows up.`  
+> Fang: 'Skill' has improved this way  
+> Onimaru:  'Skill' has improved this way  
 
 **Fang**:  
 > I think I got it...  
@@ -229,6 +235,8 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 
 ### 1. FIND POWERUP 2.1
 `Tutorial Upgrades 1/3 shows up.`
+> 1/3 Upgrade Cores Found  
+> Find two more to enhance your abilities  
 
 **Onimaru**:  
 > This is strange.  
@@ -240,9 +248,13 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 
 ### 1. FIND POWERUP 2.2
 `Tutorial Upgrades 2/3 shows up.`
+> 2/3 Upgrade Cores Found  
+> Find one more to enhance your abilities  
 
 ### 1. FIND POWERUP 2.3
 `Tutorial Upgrades 3/3 shows up.`
+> Fang: 'Skill' has improved this way  
+> Onimaru: 'Skill' has improved this way  
 
 **Fang**:  
 > I've been wondering...  
