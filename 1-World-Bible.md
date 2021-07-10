@@ -238,13 +238,12 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > 1/3 Upgrade Cores Found  
 > Find two more to enhance your abilities  
 
-**Onimaru**:  
-> This is strange.  
-> Why are these items here, scattered around?
-
 **Fang**:  
-> Are you suggesting that someone has placed them here on purpose?  
-> For us?
+> I've been wondering...  
+> Why do we never fight together?
+
+**Onimaru**:  
+> We are not programmed this way.
 
 ### 1. FIND POWERUP 2.2
 `Tutorial Upgrades 2/3 shows up.`
@@ -256,12 +255,7 @@ _The highlighting will be done using the same effect as the "Skill Cooldown Fini
 > Fang: 'Skill' has improved this way  
 > Onimaru: 'Skill' has improved this way  
 
-**Fang**:  
-> I've been wondering...  
-> Why do we never fight together?
-
-**Onimaru**:  
-> We are not programmed this way.
+> (Now we are ready nto face Duke) o smthing
 
 ## 9. TUTORIALS and POWERUPS
 ![](https://media.discordapp.net/attachments/772174897362894889/849530880166723614/Layout_text_Tuto__Powerup.png?width=1218&height=676)
