@@ -57,203 +57,135 @@ An intelligent friendly door that guards the entrances to Milibot's Factory. Wil
 ***
 
 # DIALOGUES
-## CUTSCENES
-### 1. Intro Cutscene
-_Fang jumps up to the balcony and takes cover against a wall. The camera pans to Duke, who is walking out of the Milibot Offices. During this animation, Rosamonde will explain your contract and your objective: kill Duke._
+### 1. Cutscene - Intro
+`This cutscene will explain your contract and your objective: to kill Duke.`  
 
-`SKIP BUTTON >>`
+`SKIP BUTTON >>`  
+_Fang jumps up to the balcony and takes cover against a wall._  
+_The camera pans to Duke, who is walking out of the Milibot Offices._  
+_Fang appears and shoots Duke, but the bullet bounces off his head and the two characters appear face to face, leading to the next Dialogue scene._
 
-**Rosamonde**:  
-> Fang, you are close to your target.  
-> Remember: Ambush Duke outside Milibot offices on his way to the factory.  
+### 2. Dialogue - Confronting Duke
+`This dialogue appears right after the previous cutscene.`  
 
-**Rosamonde**:  
-> You will only get one chance like this.  
-> Do not fail, or you will have to face all his security systems.
+Duke:  
+> Who do you think you are  
+> you son of a...  
 
-**Fang**:  
-> Copy that, R.
+Duke:  
+> ...Fang. It’s been a while!  
+> What do you think about  
+> this plating, impressive huh?  
 
-**Rosamonde**:  
-> I’m aware of what you are capable of, but so is he.  
-> After all, he made you what you are.  
+Duke:  
+> You would be unstoppable  
+> if you hadn’t left.  
+> So you decide to come back?  
 
-**Rosamonde**:  
-> Fang. Do NOT fail.   
-> [COMMUNICATION CLOSED]
+Fang:  
+> You wish. I came to kill you.  
+> 50 million and the pleasure  
+> of doing it myself.  
 
-**Fang**:  
-> ...    
-> As if I didn't know how to do my job. Thanks, Rosamonde.  
+Duke:  
+> I made you what you are,  
+> even if you hate it!  
+> Part of you is mine,  
+> and you should be grateful.  
 
-**Fang**:  
-> So, Oni, any last advice before we go in?  
+Duke:  
+> But, well. Let’s see how an outdated  
+> pile of junk like you performs  
+> against my latest designs…  
+> Security!  
 
-**Onimaru**:  
-> Yes. Espionage files from Rosamonde report that Milibot already has prototypes of the Thermal Plating technology.  
+### 3. GamePlay Scene - Level 1 BuildUp
+`Activates right after the end of the previous dialogue scene.`  
+_Enemy Presentation: Melee Grunts Appear while Fang recoils._  
+_Duke walks to Factory._
 
-**Onimaru**:  
-> Hope that Duke has not implemented it on himself…  
+### 4. Dialogue – Fang Tutorial
+`Activates right after the end of the previous scene.`  
 
-**Fang**:  
-> I see... Well, no time to investigate it now.  
-> Wait for my signal and if anything goes awry, you come in.  
+Onimaru:  
+> He’s running away!  
+> Don’t let him escape!  
 
-**Onimaru**:  
-> Roger that. Standing by.
+Tutorial:  
+> Tutorial Fang   
+> Tutorial Fang Ultimate  
 
-**Fang**:  
-> And Oni... How do you feel about facing your maker?  
+### 5. Dialogue – Onimaru Switch
+`Activates after crossing the Plaza door.`  
 
-**Onimaru**:  
-> It is just another job.  
+Fang:  
+> Onimaru,  
+> get the repair bots ready...  
+> I’m gonna need a break.  
 
-**Onimaru**:  
-> Do not long for your revenge, Fang, concentrate in the task.  
+Onimaru:  
+> Roger. Initialising Matter-Switch.  
 
-**Fang**:  
-> _Sigh…_ You and your military mind should try to enjoy the thrill sometime.  
-> Anyway. Let’s do this.
+`Onimaru HP bar, switch button, and ultimate bar appear in HUD.`  
 
-_Fang advances to the Plaza and finds Duke making his way out._  
-_Fang shoots Duke. Bullet-cancel effects. Duke staggers behind the exit barrier (now open)._
+Tutorial:  
+> Tutorial switch  
+> Tutorial Onimaru  
+> Tutorial Onimaru Ultimate  
 
-**Fang**:  
-> Damn. Was that the Thermal Plating?
+Onimaru:  
+> I perform better  
+> in closed spaces.  
+> Watch how it is done.  
 
-_Duke turns around and the barrier activates, closing the Plaza exit._
+### 6. GamePlay Scene – Security
+`Activates just before crossing the Pre-security door.`  
+_Objective confirmation: Camera transitions to Duke walking and entering the Factory, and transitions back to the player._  
 
-**Duke**:  
-> Oh Fang!  
-> That hurt a bit!  
-> But I’m glad to see you’re back.  
+### 7. Dialogue – Final Lvl 1
+`Activates just before crossing the Pre-security door.`  
+`The door light should start flickering when this dialogue starts.`
 
-**Duke**:  
-> I have some new upgrades to test on you that I’m sure you will like.
+Door:  
+> Oh hello guys!  
+> Where have you been?  
+> I haven’t seen you in a while!  
 
-**Fang**:  
-> You wish. I’m not gonna be your puppet ever again.
+Onimaru:  
+> It has been five years.  
+> Open up.  
+> We need to come in.  
 
-**Duke**:  
-> I made you what you are, even if you regret joining me back then.  
-> Part of you is mine, and you should be grateful.  
+Door:  
+> Aw... I'm sorry.  
+> Seems like Duke revoked your access.  
+> I don’t understand why though...  
 
-**Duke**:  
-> But well, I guess past is past.
-> Let’s see how an outdated pile of junk like you performs against my last creations…
-> Security!!
+Fang:  
+> Come on… We are friends right?  
+> Just pretend you malfunctioned  
+> or something, we won’t tell.  
 
-_Security is activated (animation, or another kind of scenical feedback)_
+Door:  
+> Fine... but it's on you.  
+> I’m taking no responsibility.  
 
-**Rosamonde**:  
-> Fang, I thought you never failed a contract. 
-> Get this done!
+Onimaru:  
+> Thanks, Door.  
 
-`>> SKIP REDIRECTS HERE`
+Door:  
+> Take care in there!  
+> Don’t get hurt!  
 
-`Tutorial 1 shows up.`
+`Doors to Level 2 open up, allowing the player to come into the factory.`
+`When player crosses the door, LOAD LVL 2`
 
-_End of cutscene. Game is activated._  
-_Enemies start spawning and Duke exits the scene walking._
 
-### 2. Duke Fleeing
-_On arriving to the Security Bridge, the camera pans, showing Duke walking through Security, and entering Milibot Factory._  
 
-**Fang**:  
-> There he is!  
-> Let's go! We almost have him!  
 
-_After Duke enters Milibot Factory and closing the previous dialoge, all the lasers in Security and Security bridge are activated while the camera returns back to the player._  
 
-**Onimaru**:  
-> Remember, dont try and risk closing up to those lasers.  
-> Last time you did I spent a week putting you back together.
 
-**Fang**:  
-> Yeah, yeah...
 
-### 3. Entering the Factory
-**Onimaru**:  
-> Be wary, Fang.  
-> We do not know what traps we might be facing behind that door.
-
-**Fang**:  
-> 
-
-## TUTORIALS
-### 1. Character Switch
-This dialogue appears right after crossing the door out of the first encounter.
-
-**Fang**:  
-> Oni, you perform better in closed spaces.  
-> Take the lead here!
-
-`Tutorial 2 shows up.`  
-_Onimaru skills and switch button will appear at this same moment in the HUD._  
-
-_Switch button should be highlighted until it is pressed._  
-_The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly._  
-
-**Onimaru**:  
-> OK Fang.  
-> Watch how it is done.
-
-## POWER UPS
-### 1. FIND POWERUP 1.1
-`Tutorial Upgrades 1/3 shows up.`  
-> 1/3 Upgrade Cores Found  
-> Find two more to enhance your abilities  
-
-**Onimaru**:  
-> Hey Fang, look at this.
-
-**Fang**:  
-> It looks like Milibot has been researching in some new technologies...  
-> I might be able to seize its power for ourselves if we find a couple more.
-
-### 2. FIND POWERUP 1.2
-`Tutorial Upgrades 2/3 shows up.`  
-> 2/3 Upgrade Cores Found  
-> Find one more to enhance your abilities  
-
-### 3. FIND POWERUP 1.3
-`Tutorial Upgrades 3/3 shows up.`  
-> Fang: 'Skill' has improved this way  
-> Onimaru:  'Skill' has improved this way  
-
-**Fang**:  
-> I think I got it...  
-> You can power it up this way, then connect it here, and that there...
-
-**Fang**:  
-> Plug it in our core and...  
-> WHOAH! Oni, try this!
-
-**Onimaru**:  
-> I am not sure about this Fang...  
-> But I trust you.
-
-### 1. FIND POWERUP 2.1
-`Tutorial Upgrades 1/3 shows up.`
-> 1/3 Upgrade Cores Found  
-> Find two more to enhance your abilities  
-
-**Fang**:  
-> I've been wondering...  
-> Why do we never fight together?
-
-**Onimaru**:  
-> We are not programmed this way.
-
-### 1. FIND POWERUP 2.2
-`Tutorial Upgrades 2/3 shows up.`
-> 2/3 Upgrade Cores Found  
-> Find one more to enhance your abilities  
-
-### 1. FIND POWERUP 2.3
-`Tutorial Upgrades 3/3 shows up.`
-> Fang: 'Skill' has improved this way  
-> Onimaru: 'Skill' has improved this way  
 
 > (Now we are ready nto face Duke) o smthing
 
