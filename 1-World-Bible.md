@@ -181,13 +181,63 @@ Door:
 `When player crosses the door, LOAD LVL 2`
 
 
+## POWER UPS
+### 1. FIND POWERUP 1.1
+`Tutorial Upgrades 1/3 shows up.`  
+> 1/3 Upgrade Cores Found  
+> Find two more to enhance your abilities  
 
+Onimaru:  
+> Hey Fang, look at this.
 
+Fang:  
+> It looks like Milibot has been researching in some new technologies...  
+> I might be able to seize its power for ourselves if we find a couple more.
 
+### 2. FIND POWERUP 1.2
+`Tutorial Upgrades 2/3 shows up.`  
+> 2/3 Upgrade Cores Found  
+> Find one more to enhance your abilities  
 
+### 3. FIND POWERUP 1.3
+`Tutorial Upgrades 3/3 shows up.`  
+> Fang: 'Skill' has improved this way  
+> Onimaru:  'Skill' has improved this way  
 
+Fang:  
+> I think I got it...  
+> You can power it up this way, then connect it here, and that there...
 
-> (Now we are ready nto face Duke) o smthing
+Fang:  
+> Plug it in our core and...  
+> WHOAH! Oni, try this!
+
+Onimaru:  
+> I am not sure about this Fang...  
+> But I trust you.
+
+### 1. FIND POWERUP 2.1
+`Tutorial Upgrades 1/3 shows up.`
+> 1/3 Upgrade Cores Found  
+> Find two more to enhance your abilities  
+
+Fang:  
+> I've been wondering...  
+> Why do we never fight together?
+
+Onimaru:  
+> We are not programmed this way.
+
+### 1. FIND POWERUP 2.2
+`Tutorial Upgrades 2/3 shows up.`
+> 2/3 Upgrade Cores Found  
+> Find one more to enhance your abilities  
+
+### 1. FIND POWERUP 2.3
+`Tutorial Upgrades 3/3 shows up.`
+> Fang: 'Skill' has improved this way  
+> Onimaru: 'Skill' has improved this way  
+
 
 ## 9. TUTORIALS and POWERUPS
 ![](https://media.discordapp.net/attachments/772174897362894889/849530880166723614/Layout_text_Tuto__Powerup.png?width=1218&height=676)
