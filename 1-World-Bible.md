@@ -175,14 +175,13 @@ Door:
 > Take care in there!  
 > Don’t get hurt!  
 
-`Doors to Level 2 open up, allowing the player to come into the factory.`
-`When player crosses the door, LOAD LVL 2`
+`Doors to Level 2 open up, allowing the player to come into the factory.`  
+`When player crosses the door, LOAD LVL 2`  
 
 
 ## POWER UPS
 ### 1. FIND POWERUP 1.1
 `Tutorial Upgrades 1/3 shows up.`  
-> 1/3 Upgrade Cores Found  
 
 Onimaru:  
 > Hey Fang, look at this.
@@ -193,12 +192,9 @@ Fang:
 
 ### 2. FIND POWERUP 1.2
 `Tutorial Upgrades 2/3 shows up.`  
-> 2/3 Upgrade Cores Found  
 
 ### 3. FIND POWERUP 1.3
 `Tutorial Upgrades 3/3 shows up.`  
-> Fang: 'Skill' has improved this way  
-> Onimaru:  'Skill' has improved this way  
 
 Fang:  
 > I think I got it...  
@@ -214,7 +210,6 @@ Onimaru:
 
 ### 1. FIND POWERUP 2.1
 `Tutorial Upgrades 1/3 shows up.`
-> 1/3 Upgrade Cores Found  
 
 Fang:  
 > I've been wondering...  
@@ -225,12 +220,9 @@ Onimaru:
 
 ### 1. FIND POWERUP 2.2
 `Tutorial Upgrades 2/3 shows up.`
-> 2/3 Upgrade Cores Found  
 
 ### 1. FIND POWERUP 2.3
 `Tutorial Upgrades 3/3 shows up.`
-> Fang: 'Skill' has improved this way  
-> Onimaru: 'Skill' has improved this way  
 
 
 ## 9. TUTORIALS and POWERUPS
