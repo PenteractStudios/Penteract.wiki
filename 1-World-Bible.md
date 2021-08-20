@@ -43,16 +43,16 @@ Skills
 
 The CEO of Milibot, rules with an iron fist and no morals, taking out whoever he needs to on his path to corporate supremacy. He has an upgraded version of 0-NMR as a personal bodyguard.
 
-### 2-NMR
-
 ### Milibots
 <img src="https://media.discordapp.net/attachments/801170570255007785/825817041436934184/1Xjz6D5JqYJ9QV2mP449A5Es9xnKef3cIVyL1P5RoheXY564VePra_6-Nvj6ujQ.png?width=676&height=676" alt="Milibot1" height="400"/>
 <img src="https://media.discordapp.net/attachments/801170570255007785/825817079113711646/1uMJP0trtgIO3WFagSYoZy7KGoXc14JbNO8hrsjcDy2u-2ZotmHU0lGMzTDorOw.png?width=554&height=677" alt="Milibot2" height="400"/>
-<img src="https://media.discordapp.net/attachments/801170570255007785/825817114388332575/1H3uhf1FGCqmvkKJWIl-blbQW-YBBZaxM4tdaBZu_cDSQ-AtASt41S2hBDEHDsDA.png?width=473&height=676" alt="Milibot3" height="400"/>
 
 ## SECONDARY CHARACTERS
 ### Rosamonde
 The CEO of Synthetica -- a “Body and mind” corporation that produces life and chrome for a price. She hires the protagonists to take out Duke in order to stop him from achieving the Tesseract technology. She speaks to Fang and 0-Nimaru over comms during certain sections of the game.
+
+### Door
+An intelligent friendly door that guards the entrances to Milibot's Factory. Will it help Fang and 0-Nimaru? Or will it follow Dukes commands and the Factory normatives?
 
 ***
 
