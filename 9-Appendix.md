@@ -118,3 +118,140 @@ The numbers are obviously a first idea that needs to be tested and can completel
 
 > ## Final Boss
 
+
+# Dialogues It.1
+**Rosamonde**:  
+> Fang, you are close to your target.  
+> Remember: Ambush Duke outside Milibot offices on his way to the factory.  
+
+**Rosamonde**:  
+> You will only get one chance like this.  
+> Do not fail, or you will have to face all his security systems.
+
+**Fang**:  
+> Copy that, R.
+
+**Rosamonde**:  
+> I’m aware of what you are capable of, but so is he.  
+> After all, he made you what you are.  
+
+**Rosamonde**:  
+> Fang. Do NOT fail.   
+> [COMMUNICATION CLOSED]
+
+**Fang**:  
+> ...    
+> As if I didn't know how to do my job. Thanks, Rosamonde.  
+
+**Fang**:  
+> So, Oni, any last advice before we go in?  
+
+**Onimaru**:  
+> Yes. Espionage files from Rosamonde report that Milibot already has prototypes of the Thermal Plating technology.  
+
+**Onimaru**:  
+> Hope that Duke has not implemented it on himself…  
+
+**Fang**:  
+> I see... Well, no time to investigate it now.  
+> Wait for my signal and if anything goes awry, you come in.  
+
+**Onimaru**:  
+> Roger that. Standing by.
+
+**Fang**:  
+> And Oni... How do you feel about facing your maker?  
+
+**Onimaru**:  
+> It is just another job.  
+
+**Onimaru**:  
+> Do not long for your revenge, Fang, concentrate in the task.  
+
+**Fang**:  
+> _Sigh…_ You and your military mind should try to enjoy the thrill sometime.  
+> Anyway. Let’s do this.
+
+_Fang advances to the Plaza and finds Duke making his way out._  
+_Fang shoots Duke. Bullet-cancel effects. Duke staggers behind the exit barrier (now open)._
+
+**Fang**:  
+> Damn. Was that the Thermal Plating?
+
+_Duke turns around and the barrier activates, closing the Plaza exit._
+
+**Duke**:  
+> Oh Fang!  
+> That hurt a bit!  
+> But I’m glad to see you’re back.  
+
+**Duke**:  
+> I have some new upgrades to test on you that I’m sure you will like.
+
+**Fang**:  
+> You wish. I’m not gonna be your puppet ever again.
+
+**Duke**:  
+> I made you what you are, even if you regret joining me back then.  
+> Part of you is mine, and you should be grateful.  
+
+**Duke**:  
+> But well, I guess past is past.
+> Let’s see how an outdated pile of junk like you performs against my last creations…
+> Security!!
+
+_Security is activated (animation, or another kind of scenical feedback)_
+
+**Rosamonde**:  
+> Fang, I thought you never failed a contract. 
+> Get this done!
+
+`>> SKIP REDIRECTS HERE`
+
+`Tutorial 1 shows up.`
+
+_End of cutscene. Game is activated._  
+_Enemies start spawning and Duke exits the scene walking._
+
+### 2. Duke Fleeing
+_On arriving to the Security Bridge, the camera pans, showing Duke walking through Security, and entering Milibot Factory._  
+
+**Fang**:  
+> There he is!  
+> Let's go! We almost have him!  
+
+_After Duke enters Milibot Factory and closing the previous dialoge, all the lasers in Security and Security bridge are activated while the camera returns back to the player._  
+
+**Onimaru**:  
+> Remember, dont try and risk closing up to those lasers.  
+> Last time you did I spent a week putting you back together.
+
+**Fang**:  
+> Yeah, yeah...
+
+### 3. Entering the Factory
+**Onimaru**:  
+> Be wary, Fang.  
+> We do not know what traps we might be facing behind that door.
+
+**Fang**:  
+> 
+
+## TUTORIALS
+### 1. Character Switch
+This dialogue appears right after crossing the door out of the first encounter.
+
+**Fang**:  
+> Oni, you perform better in closed spaces.  
+> Take the lead here!
+
+`Tutorial 2 shows up.`  
+_Onimaru skills and switch button will appear at this same moment in the HUD._  
+
+_Switch button should be highlighted until it is pressed._  
+_The highlighting will be done using the same effect as the "Skill Cooldown Finished", looped indefinetly._  
+
+**Onimaru**:  
+> OK Fang.  
+> Watch how it is done.
+
