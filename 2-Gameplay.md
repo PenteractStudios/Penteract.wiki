@@ -95,20 +95,6 @@ This upgrade is recieved at the moment the last Cell is found.
 
 ### General View
 ![](https://media.discordapp.net/attachments/834110438043418674/849284142566604840/Mockup.png?width=1203&height=677)
-![](https://media.discordapp.net/attachments/834110438043418674/849284569718325308/Layout_Skills_panel.png)
-
-
-### Character Switch
-
-![](https://media.discordapp.net/attachments/834110438043418674/849282995970244678/gifswitch.gif)
-
-### Life + Cooldowns
-* Loosing life + Hurt overlay
-* Recovering Life
-* Skill Cooldown
-* Skill Duration  
-
-![](https://cdn.discordapp.com/attachments/834110438043418674/849288669171810375/lifecooldowns.gif)
 
 ### Dialogues + Tutorials
 ![](https://cdn.discordapp.com/attachments/834110438043418674/849290483326648380/dialoguetutorial.gif)
