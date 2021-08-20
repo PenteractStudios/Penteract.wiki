@@ -102,7 +102,7 @@ Duke:
 ### 3. GamePlay Scene - Level 1 BuildUp
 `Activates right after the end of the previous dialogue scene.`  
 _Enemy Presentation: Melee Grunts Appear while Fang recoils._  
-_Duke walks to Factory._
+_Duke walks to Factory._  
 
 ### 4. Dialogue – Fang Tutorial
 `Activates right after the end of the previous scene.`  
@@ -111,10 +111,10 @@ Onimaru:
 > He’s running away!  
 > Don’t let him escape!  
 
-`Tutorial 1 - Fang Skills shows up.`
-`Tutorial 1.2 - Fang Ultimate shows up.`
+`Tutorial 1 - Fang Skills shows up.`  
+`Tutorial 1.2 - Fang Ultimate shows up.`  
 
-### 5. Dialogue – Onimaru Switch
+### 5. Dialogue – Onimaru Switch  
 `Activates after crossing the Plaza door.`  
 
 Fang:  
@@ -127,9 +127,9 @@ Onimaru:
 
 `Onimaru HP bar, switch button, and ultimate bar appear in HUD.`  
 
-`Tutorial 2 - Switch shows up.`
-`Tutorial 3 - Onimaru Skills shows up.`
-`Tutorial 3 - Onimaru Ultimate shows up.`
+`Tutorial 2 - Switch shows up.`  
+`Tutorial 3 - Onimaru Skills shows up.`  
+`Tutorial 3 - Onimaru Ultimate shows up.`  
 
 Onimaru:  
 > I perform better  
