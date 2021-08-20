@@ -60,11 +60,11 @@ An intelligent friendly door that guards the entrances to Milibot's Factory. Wil
 ### 1. Cutscene - Intro
 `This cutscene will explain your contract and your objective: to kill Duke.`  
 
-`SKIP BUTTON >>`  
+`SKIP BUTTON >> (skips the full cinematic)`  
 _Fang jumps up to the balcony and takes cover against a wall._  
 _The camera pans to Duke, who is walking out of the Milibot Offices._  
 _Fang appears and shoots Duke, but the bullet bounces off his head and the two characters appear face to face, leading to the next Dialogue scene._
-
+ 
 ### 2. Dialogue - Confronting Duke
 `This dialogue appears right after the previous cutscene.`  
 
