@@ -111,9 +111,8 @@ Onimaru:
 > He’s running away!  
 > Don’t let him escape!  
 
-Tutorial:  
-> Tutorial Fang   
-> Tutorial Fang Ultimate  
+`Tutorial 1 - Fang Skills shows up.`
+`Tutorial 1.2 - Fang Ultimate shows up.`
 
 ### 5. Dialogue – Onimaru Switch
 `Activates after crossing the Plaza door.`  
@@ -128,10 +127,9 @@ Onimaru:
 
 `Onimaru HP bar, switch button, and ultimate bar appear in HUD.`  
 
-Tutorial:  
-> Tutorial switch  
-> Tutorial Onimaru  
-> Tutorial Onimaru Ultimate  
+`Tutorial 2 - Switch shows up.`
+`Tutorial 3 - Onimaru Skills shows up.`
+`Tutorial 3 - Onimaru Ultimate shows up.`
 
 Onimaru:  
 > I perform better  
@@ -185,7 +183,6 @@ Door:
 ### 1. FIND POWERUP 1.1
 `Tutorial Upgrades 1/3 shows up.`  
 > 1/3 Upgrade Cores Found  
-> Find two more to enhance your abilities  
 
 Onimaru:  
 > Hey Fang, look at this.
@@ -197,7 +194,6 @@ Fang:
 ### 2. FIND POWERUP 1.2
 `Tutorial Upgrades 2/3 shows up.`  
 > 2/3 Upgrade Cores Found  
-> Find one more to enhance your abilities  
 
 ### 3. FIND POWERUP 1.3
 `Tutorial Upgrades 3/3 shows up.`  
@@ -219,7 +215,6 @@ Onimaru:
 ### 1. FIND POWERUP 2.1
 `Tutorial Upgrades 1/3 shows up.`
 > 1/3 Upgrade Cores Found  
-> Find two more to enhance your abilities  
 
 Fang:  
 > I've been wondering...  
@@ -231,7 +226,6 @@ Onimaru:
 ### 1. FIND POWERUP 2.2
 `Tutorial Upgrades 2/3 shows up.`
 > 2/3 Upgrade Cores Found  
-> Find one more to enhance your abilities  
 
 ### 1. FIND POWERUP 2.3
 `Tutorial Upgrades 3/3 shows up.`
