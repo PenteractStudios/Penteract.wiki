@@ -83,6 +83,79 @@ This upgrade is recieved at the moment the last Cell is found.
 ### Lasers
 ### Fire Floor
 
+# Boss: Duke
+
+## Attack list
+
+1. Relatively slow energy sphere (similar to ranged but faster)
+2. Random tiles flamethrower from the floor
+3. Super punch.
+4. Duke calls Milibot troops (melee, ranged and special)
+5. Lasers on the walls
+6. Starts shooting, in a cone, energy spheres and beams defined patterns (bullet hell attack).
+7. Barrel throwing
+8. See section below
+
+## Defense mechanisms
+The boss needs defensive capabilities (or attack without interruption) and mechanisms to detect the counter-pattern of the player and do something about it.
+* Shield (90 degrees coverage) (appears from the weapon).
+* Phase change. Will have multiple phases that activate when certain requirements are met.
+* Troops spawning is a mechanism to protect himself while attacking.
+
+## Phases and AI
+
+### General
+Kill Duke by lowering his health bar. When he reaches certain thresholds he changes phase, adding new attacks to his repertoire.
+
+Duke has a strong-built figure and is slightly larger than Onimaru. He has strange proportions compared to a human (abnormally large arms and torso).
+
+### Intro cutscene
+Protected behind a laser barrier at the other end of the room, Duke is preparing himself for battle. A mechanical contraption attaches a laser machine gun to his left arm and a sword on his right. The laser barrier disappears and Duke jumps down to the arena. 
+
+### Phase 1 (100%-70%hp)
+Duke fires his ranged weapon at you constantly while moving around. If he receives 5%hp damage really fast he activates a shield for a number of seconds and stops moving (continues shooting).
+
+If you get too close he will slash you with his sword (shield-breaking).
+Below 85%hp, random tiles on the map will start spitting fire and every X seconds Duke will perform a bullet hell attack.
+
+![](https://cdn.discordapp.com/attachments/801170570255007785/888077408413052978/phase1.jpg)
+
+### Phase 2 (70%-40%hp)
+Repeat the following:
+1. Fire spitting tiles stop. Duke retreats to the far wall and shields himself, then enemies start jumping in (a finite number). Duke throws explosive barrels while shielding.
+
+2. When you clear the enemy troops, a momentary break while Duke lowers his barrier. Then, random tiles on the map will start spitting fire every X seconds. Duke proceeds like in phase 1. But every time Onimaru shields up for Y seconds, Duke will charge him, perform a shield-breaking weapon attack.
+
+3. Under 60% start in 1 but with Lasers on the walls activated. And change this condition to 50%.
+
+
+![](https://cdn.discordapp.com/attachments/801170570255007785/888076711038705684/DukePhase2.png)
+
+### Phase 3 (40%hp)
+Duke goes wild. Both Lasers on the walls and fire-spitting tiles on the map activated. 
+
+Duke starts combining charging to you+melee weapon attack, shoot, and bullet-hell attack. 
+When he loses 10%hp he calls milibot troops and changes its pattern to shielding/moving+shooting combined with the bullet hell attack. Uses melee weapon attack if the player approaches.
+When he loses 10%hp starts at 1 again.
+
+![](https://cdn.discordapp.com/attachments/801170570255007785/888078098753527898/Dukephase3.jpg)
+
+### Kill Sequence + Victory
+
+Option A: The fancy one
+When lowering Duke’s hp bar to 0, a cutscene triggers:
+
+Duke falls to the ground backwards, clearly hurt. A flash happens offscreen (the character swap effect), and both Fang and Onimaru approach him.
+
+Onimaru: Beep boop something something
+
+Duke:  Let me go! I’ll pay you double what she offers!
+
+Fang: We came for something better than money.
+
+Fang shoots Duke in the head. 
+
+
 ***
 
 # UI
