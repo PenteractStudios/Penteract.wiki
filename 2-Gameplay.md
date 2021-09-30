@@ -155,6 +155,19 @@ Fang: We came for something better than money.
 
 Fang shoots Duke in the head. 
 
+## Boss-player skill interactions
+
+*Damage*
+
+Duke suffers damage from 0-nimaru and Fang's attacks. However, while he is charging or shooting the Bullet hell, the damage is halved.
+
+*EMP*
+
+Duke is affected by the EMP unless he is outside of the map throwing barrels or charging. If you have the EMP upgrade, he will suffer double damage while stunned.
+
+*Blast*
+
+Blast pushes Duke like any other enemy, unless he is charging or throwing barrels.
 
 ***
 
